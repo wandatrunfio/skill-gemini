@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 1. Cambia il titolo della pagina -->
+<title>Titolo dell'approfondimento – Gem e skill di Gemini</title>
+<meta name="description" content="Una frase su cosa si impara in questo approfondimento.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 27 11 16 29 5 11z' fill='%237b4bb7'/%3E%3Crect x='17' y='17' width='13' height='12' rx='3' fill='%2312786b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem('gs-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+<header class="topbar">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 11 16 29 5 11z" fill="#7b4bb7"/><rect x="17" y="17" width="13" height="12" rx="3" fill="#12786b"/></svg>
+    <span class="brand-text">Gem e skill di Gemini</span>
+  </a>
+  <span class="spacer"></span>
+  <button class="icon-btn" id="themeBtn" aria-label="Cambia tema chiaro o scuro">Scuro</button>
+</header>
+
+<main class="article">
+  <a class="back" href="../index.html#approfondimenti">Torna alla guida</a>
+
+  <!-- 2. Titolo e frase introduttiva -->
+  <h1>Titolo dell'approfondimento</h1>
+  <p class="lead" style="font-size:1.2rem">Prima frase: che cosa si impara e perché serve. Massimo due frasi.</p>
+
+  <!-- 3. Le sezioni. Copia e incolla i blocchi che ti servono. -->
+  <section class="section">
+    <h2>Prima sezione</h2>
+    <p>Testo normale. Per evidenziare una frase chiave usa <mark>questo evidenziatore</mark>.</p>
+
+    <div class="callout tip"><p><strong>Consiglio:</strong> riquadro verde per suggerimenti pratici.</p></div>
+    <div class="callout warn"><p><strong>Attenzione:</strong> riquadro rosso per scadenze ed errori da evitare.</p></div>
+    <div class="callout"><p>Riquadro blu per note neutre.</p></div>
+  </section>
+
+  <section class="section">
+    <h2>Passi da seguire</h2>
+    <!-- Ogni passo ha un data-step diverso: scegli un prefisso unico per pagina (qui "mod-") -->
+    <div class="phase" data-phase="mod">
+      <div class="phase-head"><h3>Titolo della procedura</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+      <ol class="steps">
+        <li data-step="mod-1"><label><input type="checkbox"><span class="step-body"><strong>Primo passo.</strong> Spiegazione.</span></label></li>
+        <li data-step="mod-2"><label><input type="checkbox"><span class="step-body"><strong>Secondo passo.</strong> Spiegazione.</span></label></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Un file SKILL.md da copiare o scaricare</h2>
+    <!-- Il testo della skill sta nel blocco <script type="text/plain"> in fondo alla pagina -->
+    <div class="code"><div class="code-bar"><span class="file">nome-skill/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-mod1">Copia</button><button class="btn primary" data-download="tpl-mod1" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-mod1" data-template="tpl-mod1"></pre></div>
+  </section>
+
+  <section class="section">
+    <h2>Tabella</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Colonna 1</th><th>Colonna 2</th></tr></thead>
+        <tbody><tr><td>Valore</td><td>Valore</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Domande frequenti</h2>
+    <div class="faq">
+      <details><summary>Domanda</summary><div class="faq-body"><p>Risposta.</p></div></details>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Fonti</h2>
+    <ul>
+      <li><a href="https://support.google.com/gemini/answer/17094296?hl=it">Creare e gestire le skill nell'app Gemini – Guida Gemini</a></li>
+    </ul>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="text/plain" id="tpl-mod1">---
+name: nome-skill
+description: Cosa fa la skill. Usala quando...
+---
+
+# Nome skill
+
+## Regole
+- Prima regola.
+</script>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

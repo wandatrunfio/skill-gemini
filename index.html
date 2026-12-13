@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gem e skill di Gemini: guida completa per la scuola</title>
+<meta name="claude:search" content="Guida interattiva per docenti sui Gem e sulle skill di Gemini, con la loro valenza pedagogica, con la transizione di fine 2026. Si sceglie il proprio account, si seguono tutorial passo passo con caselle da spuntare e si copiano modelli pronti. Stile quaderno a quadretti con inchiostro blu, penna rossa ed evidenziatore. Simile a un manuale didattico o a un tutorial online.">
+<meta name="description" content="Che cosa sono i Gem e le skill di Gemini, come cambiano a fine 2026 e come crearli passo passo per la didattica, con modelli pronti da copiare.">
+<meta property="og:title" content="Gem e skill di Gemini: guida completa per la scuola">
+<meta property="og:description" content="Tutorial passo passo, modelli pronti e strumenti interattivi per docenti.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 27 11 16 29 5 11z' fill='%237b4bb7'/%3E%3Crect x='17' y='17' width='13' height='12' rx='3' fill='%2312786b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('gs-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-controls="toc" aria-expanded="false">Indice</button>
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 11 16 29 5 11z" fill="#7b4bb7"/><rect x="17" y="17" width="13" height="12" rx="3" fill="#12786b"/></svg>
+    <span class="brand-text">Gem e skill di Gemini</span>
+  </a>
+  <span class="spacer"></span>
+  <button class="icon-btn" id="themeBtn" aria-label="Cambia tema chiaro o scuro">Scuro</button>
+</header>
+
+<div class="layout" id="top">
+  <nav class="toc" id="toc" aria-label="Indice della guida">
+    <h2>Indice</h2>
+    <ol>
+      <li><a href="#situazione">La situazione a dicembre 2026</a></li>
+      <li><a href="#gem">Che cos'è un Gem</a></li>
+      <li><a href="#skill">Che cos'è una skill</a></li>
+      <li><a href="#pedagogia">Perché le skill funzionano</a></li>
+      <li><a href="#istruzioni">Come si scrivono buone istruzioni</a></li>
+      <li><a href="#tutorial-gem">Tutorial A: creare un Gem</a></li>
+      <li><a href="#gem-pronti">Quattro Gem pronti</a></li>
+      <li><a href="#tutorial-skill">Tutorial B: creare una skill</a></li>
+      <li><a href="#skill-pronte">Cinque skill pronte</a></li>
+      <li><a href="#gestire">Gestire, condividere e migrare</a></li>
+      <li><a href="#classe">Uso in classe, età e privacy</a></li>
+      <li><a href="#approfondimenti">Approfondimenti</a></li>
+      <li><a href="#fonti">Fonti</a></li>
+    </ol>
+    <p class="toc-note">Le sezioni lette si segnano con ✓. I passi dei tutorial che spunti restano salvati in questo browser.</p>
+  </nav>
+
+  <main id="contenuto">
+    <!-- ================= APERTURA ================= -->
+    <section class="hero" aria-labelledby="titolo">
+      <div>
+        <h1 id="titolo">Dai <span class="gem-word">Gem</span> alle <span class="skill-word">skill</span> di Gemini</h1>
+        <p class="lead">Guida completa per la scuola: che cosa sono, che cosa cambia e come crearli passo passo, con modelli pronti da copiare.</p>
+        <div class="author"><img src="assets/img/logo-wanda-trunfio.png" alt="Logo di Wanda Trunfio" width="72" height="72"><div><p>A cura di <strong>Wanda Trunfio</strong>, formatrice AI</p><p class="author-sub">Innovazione didattica e intelligenza artificiale</p></div></div>
+        <p class="hero-meta"><span id="countdownHero"></span></p>
+      </div>
+      <svg class="morph" viewBox="0 0 460 300" role="img" aria-label="Un Gem, una pietra sfaccettata, si trasforma in tre skill: blocchi componibili da combinare">
+        <g class="facet">
+          <polygon points="140,60 210,100 190,200 140,250 90,200 70,100" fill="#7b4bb7"/>
+          <polygon points="140,60 210,100 140,120 70,100" fill="#9b72d0"/>
+          <polygon points="70,100 140,120 140,250 90,200" fill="#6a3ea3"/>
+          <polygon points="140,120 210,100 190,200 140,250" fill="#5b3591"/>
+        </g>
+        <path class="arrow" d="M205 150 h48 m-12 -10 l12 10 -12 10" stroke="#c8102e" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="block"><rect x="262" y="70" width="190" height="46" rx="10" fill="#12786b"/><text x="276" y="99" fill="#fff" font-family="JetBrains Mono, monospace" font-size="14">/tutor-socratico</text></g>
+        <g class="block"><rect x="262" y="126" width="190" height="46" rx="10" fill="#0e5c52"/><text x="276" y="155" fill="#fff" font-family="JetBrains Mono, monospace" font-size="14">/verifica</text></g>
+        <g class="block"><rect x="262" y="182" width="190" height="46" rx="10" fill="#1d3a8a"/><text x="276" y="211" fill="#fff" font-family="JetBrains Mono, monospace" font-size="14">/linguaggio-semplice</text></g>
+      </svg>
+    </section>
+
+    <section class="picker" aria-labelledby="picker-title">
+      <h2 id="picker-title">Che account usi?</h2>
+      <p>Scegli il tuo caso: vedi subito cosa puoi fare con Gem e skill e le righe delle tabelle che ti riguardano vengono evidenziate.</p>
+      <div class="picker-options" role="group" aria-label="Tipo di account">
+        <button class="chip" aria-pressed="false" data-account="personale">Personale, 18 anni o più</button>
+        <button class="chip" aria-pressed="false" data-account="minore">Personale di un minorenne</button>
+        <button class="chip" aria-pressed="false" data-account="docente">Scolastico, docente</button>
+        <button class="chip" aria-pressed="false" data-account="studente">Scolastico, studente</button>
+        <button class="chip" aria-pressed="false" data-account="azienda">Workspace aziendale</button>
+      </div>
+      <div class="verdict" id="verdict" hidden aria-live="polite">
+        <div class="v-gem"><h3>Gem</h3><p id="vGem"></p></div>
+        <div class="v-skill"><h3>Skill</h3><p id="vSkill"></p></div>
+        <div class="v-todo"><h3>Cosa fare adesso</h3><p id="vTodo"></p></div>
+      </div>
+    </section>
+
+    <!-- ================= 1. SITUAZIONE ================= -->
+    <section class="section" id="situazione" aria-labelledby="h-situazione">
+      <div class="section-head"><span class="section-num" aria-hidden="true">1</span><h2 id="h-situazione">La situazione a dicembre 2026</h2></div>
+      <p class="lead">Google sta sostituendo i Gem con le <strong>skill</strong>. <mark>Con un account Google personale i Gem non si possono più usare né creare dal 17 novembre 2026.</mark> Con un account scolastico Google Workspace for Education funzionano ancora, almeno fino al 1° giugno 2027.</p>
+      <p>Google ha annunciato le skill il 30 settembre 2026 come istruzioni riutilizzabili destinate a prendere il posto dei Gem (<a href="https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/">Google, blog ufficiale</a>).</p>
+
+      <h3>Le date chiave</h3>
+      <div class="timeline" id="timeline">
+        <div class="tl-item" data-date="2026-09-30"><span class="tl-date">30 settembre 2026</span><p>Google annuncia le skill come sostitute dei Gem.</p></div>
+        <div class="tl-item deadline" data-date="2026-11-17"><span class="tl-date">17 novembre 2026</span><p>Account personali: i Gem passano in sola lettura. Account Workspace: i Gem si spostano nelle Impostazioni dell'app Gemini e continuano a funzionare.</p></div>
+        <div class="tl-item deadline" data-date="2026-12-17"><span class="tl-date">17 dicembre 2026</span><p>Account personali: i Gem vengono rimossi da Gemini Apps, con i loro file.</p></div>
+        <div class="tl-item" data-date="2027-03-01"><span class="tl-date">1° marzo 2027, al più presto</span><p>Workspace business, enterprise e non profit: i Gem non si possono più usare.</p></div>
+        <div class="tl-item deadline" data-date="2027-06-01"><span class="tl-date">1° giugno 2027, al più presto</span><p>Workspace for Education: fine dei Gem, anche in Google Classroom.</p></div>
+      </div>
+
+      <h3>Cosa vale per ogni tipo di account</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Account</th><th class="col-gem">Gem</th><th class="col-skill">Skill</th></tr></thead>
+          <tbody>
+            <tr id="row-personale"><td>Personale, 18 anni o più</td><td>Sola lettura dal 17 novembre 2026: visibili ma non utilizzabili, modificabili o creabili. Rimossi il 17 dicembre 2026</td><td>Disponibili nell'app Gemini; i Gem vengono ricreati automaticamente come skill</td></tr>
+            <tr id="row-minore"><td>Personale, meno di 18 anni</td><td>Passaggio in una data non ancora annunciata</td><td>In arrivo</td></tr>
+            <tr id="row-azienda"><td>Workspace business, enterprise, non profit</td><td>Spostati nelle Impostazioni dell'app Gemini il 17 novembre 2026; utilizzabili fino al 1° marzo 2027 al più presto</td><td>Nell'app Gemini e, con le edizioni idonee, nelle app Workspace</td></tr>
+            <tr id="row-edu"><td>Workspace for Education</td><td>Spostati nelle Impostazioni; si creano, modificano e usano fino al 1° giugno 2027 al più presto</td><td>Nell'app Gemini; nelle app Workspace solo con Google AI Pro for Education e per utenti maggiorenni</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source">Fonti della tabella: <a href="https://support.google.com/gemini/answer/18560919?hl=it">Guida Gemini sulla transizione</a> e <a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">Guida per amministratori Workspace</a>. La disponibilità per edizione viene dal <a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">blog Workspace Updates</a>.</p>
+
+      <h3>Una precisazione importante per la lezione</h3>
+      <p>Secondo Google, i Gem si usano nell'app Gemini ma <strong>non dentro le app Workspace</strong> come Documenti o Gmail. Le skill invece funzionano sia nell'app Gemini sia nelle app Workspace (<a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">Guida per amministratori Workspace</a>). Attenzione: le skill create nell'app Gemini non compaiono nelle app Workspace. Per usarle in entrambi i posti vanno create due volte.</p>
+      <p>In Google Classroom i Gem assegnati agli studenti verranno rimossi dal 1° giugno 2027 in poi. Google suggerisce di passare a Gemini Notebook e all'Apprendimento guidato (<a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">Workspace Updates</a>).</p>
+      <div class="callout tip"><p><strong>In pratica:</strong> spiega i Gem perché molte scuole li usano ancora fino a giugno 2027. Insegna a costruire le skill perché sono lo strumento che resta.</p></div>
+    </section>
+
+    <!-- ================= 2. GEM ================= -->
+    <section class="section" id="gem" aria-labelledby="h-gem">
+      <div class="section-head"><span class="section-num" aria-hidden="true">2</span><h2 id="h-gem">Che cos'è un Gem <span class="tag tag-gem">Gem</span></h2></div>
+      <p class="lead">Un Gem è una versione personalizzata di Gemini: un assistente con un compito fisso, istruzioni salvate una volta e, se serve, documenti propri da consultare. Si apre come una chat separata e si comporta sempre allo stesso modo.</p>
+
+      <h3>Di cosa è fatto</h3>
+      <p class="part-hint">Clicca su ogni componente per vedere un esempio scolastico.</p>
+      <div class="anatomy is-gem">
+        <button class="part" aria-expanded="false"><span class="part-name">Nome</span><span class="part-what">Come appare nell'elenco dei Gem</span><span class="part-more">Esempio: “Socrate – Storia 3B”</span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">Istruzioni</span><span class="part-what">Ruolo, compito, contesto, formato e regole di comportamento</span><span class="part-more">Esempio: “Non dare mai la soluzione; fai una domanda per volta”</span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">Conoscenza <small>(facoltativa)</small></span><span class="part-what">File da cui il Gem attinge: PDF, documenti, file di Drive</span><span class="part-more">Esempio: dispensa del docente, griglia di valutazione</span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">Anteprima</span><span class="part-what">Riquadro per provarlo prima di salvarlo</span><span class="part-more">Esempio: simulare uno studente che chiede la soluzione</span></button>
+      </div>
+      <p>Google consiglia di descrivere nelle istruzioni obiettivi, comportamento desiderato e formato preferito delle risposte (<a href="https://support.google.com/gemini/answer/15235603?hl=it">Guida Google sui Gem</a>).</p>
+
+      <h3>Cosa si costruisce, in concreto</h3>
+      <p>Con un Gem si costruisce un <strong>assistente specializzato</strong> che non richiede di ripetere ogni volta le stesse indicazioni. A scuola i casi tipici sono:</p>
+      <div class="uses">
+        <div><h4>Per gli studenti</h4><p>Tutor socratico, allenatore per l'interrogazione, compagno di dibattito, correttore che segnala gli errori senza riscrivere il testo.</p></div>
+        <div><h4>Per il docente</h4><p>Generatore di verifiche su un formato fisso, assistente per adattare testi, redattore di feedback con una griglia di valutazione, aiuto nella progettazione di unità didattiche.</p></div>
+        <div><h4>Per la scuola</h4><p>Assistente che risponde sul regolamento d'istituto o sul PTOF caricati come conoscenza.</p></div>
+      </div>
+
+      <h3>Vantaggi</h3>
+      <ol>
+        <li><strong>Coerenza</strong>: tutti gli studenti ricevono lo stesso tipo di supporto, con le regole decise dal docente.</li>
+        <li><strong>Risparmio di tempo</strong>: il prompt lungo si scrive una volta sola.</li>
+        <li><strong>Risposte ancorate ai materiali</strong>: con i file in Conoscenza il Gem lavora sui contenuti del corso, non su informazioni generiche.</li>
+        <li><strong>Condivisione</strong>: si può dare il link ai colleghi o agli studenti, con permessi gestiti come in Google Drive (<a href="https://support.google.com/gemini/answer/16504957">Guida Google sulla condivisione</a>).</li>
+        <li><strong>Nessuna programmazione</strong>: basta saper scrivere istruzioni chiare.</li>
+      </ol>
+
+      <h3>Limiti</h3>
+      <ul>
+        <li>Un Gem è una chat a sé: non si possono combinare due Gem nella stessa conversazione.</li>
+        <li>Non funziona dentro Documenti, Gmail o Presentazioni.</li>
+        <li>Può sbagliare come Gemini: le risposte vanno verificate.</li>
+        <li>Ha una scadenza: negli account scolastici smetterà di funzionare dal 1° giugno 2027 al più presto.</li>
+      </ul>
+    </section>
+
+    <!-- ================= 3. SKILL ================= -->
+    <section class="section" id="skill" aria-labelledby="h-skill">
+      <div class="section-head"><span class="section-num" aria-hidden="true">3</span><h2 id="h-skill">Che cos'è una skill <span class="tag tag-skill">Skill</span></h2></div>
+      <p class="lead">Una skill è un pacchetto di istruzioni riutilizzabili che insegna a Gemini a svolgere un compito preciso. Non apre una chat separata come il Gem: <mark>si richiama dentro qualsiasi conversazione, anche insieme ad altre skill.</mark></p>
+      <p>Google la definisce un insieme di istruzioni personalizzate da usare ogni volta che si interroga Gemini, nell'app e nella maggior parte delle app Workspace (<a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">Workspace Updates</a>).</p>
+
+      <h3>Anatomia di una skill</h3>
+      <p class="part-hint">Clicca su ogni elemento per vedere le regole.</p>
+      <div class="anatomy is-skill">
+        <button class="part" aria-expanded="false"><span class="part-name">Nome</span><span class="part-what">Identifica la skill e la richiama con <code>/</code></span><span class="part-more">Nel file SKILL.md: minuscole e trattini, per esempio <code>tutor-socratico</code></span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">Descrizione</span><span class="part-what">Dice a Gemini <strong>quando</strong> usarla da sola</span><span class="part-more">La parte più importante: deve nominare situazioni e parole tipiche</span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">Istruzioni</span><span class="part-what">Dicono <strong>come</strong> svolgere il compito</span><span class="part-more">Brevi, specifiche, con esempi dell'output atteso</span></button>
+        <button class="part" aria-expanded="false"><span class="part-name">File <small>(facoltativi)</small></span><span class="part-what">Materiali di riferimento: griglie, modelli, dispense</span><span class="part-more">Fino a 100 MB in tutto; niente audio, video, archivi o .doc/.xls/.ppt</span></button>
+      </div>
+      <p class="source">Regole e limiti vengono dalla <a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>.</p>
+
+      <h3>Il file SKILL.md</h3>
+      <p>Dietro ogni skill c'è un file di testo chiamato <code>SKILL.md</code>. Le skill di Gemini seguono lo standard aperto SKILL.md: una skill scritta per un'altra piattaforma compatibile si può riusare (<a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">Workspace Updates</a>). Il file ha due parti: un'intestazione tra due righe <code>---</code> con nome e descrizione, poi le istruzioni in Markdown (<a href="https://agentskills.io/specification">specifica Agent Skills</a>).</p>
+      <div class="code"><div class="code-bar"><span class="file">SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#ex-skill">Copia</button></div>
+<pre id="ex-skill">---
+name: tutor-socratico
+description: Guida lo studente con domande senza dare la soluzione. Usala quando uno studente chiede aiuto su un esercizio, un concetto o un compito.
+---
+
+# Tutor socratico
+
+## Regole
+- Non dare mai la risposta finale.
+- Fai una sola domanda per messaggio.</pre></div>
+      <p>Una skill con file allegati è una cartella con lo stesso nome della skill:</p>
+      <div class="code"><div class="code-bar"><span class="file">struttura della cartella</span></div>
+<pre>tutor-socratico/
+├── SKILL.md
+├── dispensa-rivoluzione-francese.pdf
+└── griglia-valutazione.docx</pre></div>
+
+      <h3>Come si attiva</h3>
+      <ul>
+        <li><strong>A mano</strong>: si digita <code>/</code> nella casella di chat e si sceglie la skill dall'elenco.</li>
+        <li><strong>Da sola</strong>: Gemini usa le skill attive quando la richiesta corrisponde alla descrizione.</li>
+        <li><strong>In combinazione</strong>: più skill nella stessa richiesta, per esempio <code>/verifica-differenziata</code> insieme a <code>/linguaggio-semplice</code>.</li>
+      </ul>
+      <p class="source">Fonte: <a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>.</p>
+
+      <h3>Gem e skill a confronto</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Caratteristica</th><th class="col-gem">Gem</th><th class="col-skill">Skill</th></tr></thead>
+          <tbody>
+            <tr><td>Dove si usa</td><td>Chat dedicata nell'app Gemini</td><td>In ogni chat dell'app Gemini e nelle app Workspace idonee</td></tr>
+            <tr><td>Combinabile</td><td>No, un Gem per conversazione</td><td>Sì, più skill nella stessa richiesta</td></tr>
+            <tr><td>Attivazione</td><td>Si apre il Gem</td><td>Con <code>/</code> o in automatico dalla descrizione</td></tr>
+            <tr><td>Formato</td><td>Interno a Gemini</td><td>File SKILL.md scaricabile come .zip e riutilizzabile</td></tr>
+            <tr><td>File allegati</td><td>Sì, in Conoscenza</td><td>Sì, fino a 100 MB</td></tr>
+            <tr><td>Condivisione</td><td>Link, come in Drive</td><td>Copia in Drive, con permessi Visualizzatore o Editor</td></tr>
+            <tr><td>Futuro</td><td>In dismissione</td><td>Strumento che sostituisce i Gem</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Vantaggi delle skill</h3>
+      <ol>
+        <li><strong>Modularità</strong>: invece di un assistente unico che fa tutto, tanti mattoncini combinabili.</li>
+        <li><strong>Attivazione automatica</strong>: lo studente non deve ricordarsi di aprire lo strumento giusto.</li>
+        <li><strong>Portabilità</strong>: il file SKILL.md si scarica, si archivia, si modifica con un editor di testo e si condivide.</li>
+        <li><strong>Integrazione</strong>: le skill possono richiamarne altre per costruire flussi più complessi (<a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>).</li>
+      </ol>
+
+      <h3>Limiti attuali</h3>
+      <ul>
+        <li>Non funzionano ancora con Canvas, Deep Research, creazione di video e musica, Apprendimento guidato (<a href="https://support.google.com/gemini/answer/18560919?hl=it">Guida sulla transizione</a>).</li>
+        <li>Massimo 100 skill attive contemporaneamente.</li>
+        <li>Gli script inclusi non possono accedere a internet.</li>
+        <li>Per aggiornare i file allegati bisogna ricaricare l'intera skill.</li>
+      </ul>
+    </section>
+
+    <!-- ================= 4. PEDAGOGIA ================= -->
+    <section class="section" id="pedagogia" aria-labelledby="h-pedagogia">
+      <div class="section-head"><span class="section-num" aria-hidden="true">4</span><h2 id="h-pedagogia">Perché le skill funzionano: valenza pedagogica e didattica</h2></div>
+      <p class="lead">Una skill trasforma un assistente generico in un ambiente progettato dal docente, che decide quando l'IA aiuta, quanto e in che modo. <mark>La ricerca più recente indica che è proprio questa progettazione a separare l'IA che fa imparare da quella che fa solo finire il compito.</mark></p>
+
+      <h3>Che cosa dicono le evidenze</h3>
+      <p>Il rapporto <a href="https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html">OCSE Digital Education Outlook 2026</a> riassume così la ricerca internazionale: svolgere bene un compito con l'IA non significa averlo imparato. Gli strumenti generalisti migliorano la prestazione, mentre quelli progettati con un'intenzione pedagogica mostrano miglioramenti duraturi. L'OCSE segnala anche il rischio di “pigrizia metacognitiva”: delegare il ragionamento a un chatbot può frenare l'acquisizione di competenze.</p>
+
+      <h4>Lo studio più chiaro: stessa IA, istruzioni diverse</h4>
+      <p>Un esperimento pubblicato su <a href="https://doi.org/10.1073/pnas.2422633122">PNAS nel 2025</a> (Bastani e colleghi, Università della Pennsylvania) ha coinvolto quasi mille studenti di matematica di scuola superiore. Un gruppo usava un ChatGPT normale, un altro una versione con istruzioni didattiche che non davano la soluzione. Risultati rispetto alla classe senza IA (<a href="https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/">Knowledge at Wharton</a>):</p>
+      <div class="evidence" role="img" aria-label="Durante l'esercitazione: chatbot generico più 48 per cento, tutor con istruzioni didattiche più 127 per cento. All'esame senza IA: chatbot generico meno 17 per cento, tutor con istruzioni didattiche circa come la classe senza IA.">
+        <div class="ev-group">
+          <h5>Durante l'esercitazione, con l'IA</h5>
+          <div class="ev-row"><span class="ev-label">Chatbot generico</span><span class="ev-track"><span class="ev-bar ev-base" style="width:37.8%"></span></span><span class="ev-val">+48%</span></div>
+          <div class="ev-row"><span class="ev-label">Tutor con istruzioni didattiche</span><span class="ev-track"><span class="ev-bar ev-tutor" style="width:100%"></span></span><span class="ev-val">+127%</span></div>
+        </div>
+        <div class="ev-group">
+          <h5>All'esame, senza IA</h5>
+          <div class="ev-row"><span class="ev-label">Chatbot generico</span><span class="ev-track neg"><span class="ev-bar ev-neg" style="width:13.4%"></span></span><span class="ev-val neg">−17%</span></div>
+          <div class="ev-row"><span class="ev-label">Tutor con istruzioni didattiche</span><span class="ev-track"><span class="ev-zero"></span></span><span class="ev-val">≈ 0</span></div>
+        </div>
+      </div>
+      <p>Senza regole, gli studenti hanno usato il chatbot come una stampella e all'esame sono andati peggio di chi non l'aveva mai usato. Le istruzioni del tutor hanno annullato quel danno. <strong>Le istruzioni del tutor sono esattamente ciò che si scrive in una skill.</strong></p>
+
+      <h4>Altre ricerche</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Studio</th><th>Cosa ha trovato</th><th>Cosa insegna per le skill</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://doi.org/10.1038/s41598-025-97652-6">Kestin e colleghi, Harvard, <em>Scientific Reports</em> 2025</a></td><td>Un tutor IA costruito sulle stesse buone pratiche didattiche del corso ha fatto imparare di più in meno tempo rispetto a una lezione di apprendimento attivo, con studenti più coinvolti e motivati.</td><td>Il risultato dipende dal progetto pedagogico scritto nelle istruzioni, non dallo strumento in sé.</td></tr>
+            <tr><td><a href="https://arxiv.org/abs/2412.09315">Fan e colleghi, <em>British Journal of Educational Technology</em> 2025</a></td><td>Con ChatGPT gli studenti hanno migliorato il punteggio del testo, ma non la motivazione né il trasferimento delle conoscenze, e hanno svolto meno attività metacognitive.</td><td>Servono regole che chiedano di pianificare, spiegare e rivedere il proprio lavoro.</td></tr>
+            <tr><td><a href="https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html">OCSE, Digital Education Outlook 2026</a></td><td>Il vantaggio di chi usa un chatbot generico spesso sparisce, o si rovescia, quando l'IA viene tolta all'esame.</td><td>La valutazione degli apprendimenti va fatta anche senza IA.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Le teorie che spiegano perché</h3>
+      <p>Le regole delle skill pronte di questa guida non sono scelte di gusto: traducono principi consolidati delle scienze dell'apprendimento.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Principio</th><th>Che cosa afferma</th><th>Come lo traduce una skill</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Zona di sviluppo prossimale</strong><br><span class="source">Vygotskij, <em>Mind in Society</em>, 1978</span></td><td>Si impara meglio nello spazio tra ciò che lo studente sa fare da solo e ciò che sa fare con l'aiuto di qualcuno più esperto.</td><td>“Parti da ciò che lo studente sa già” e calibra l'aiuto su quel livello.</td></tr>
+            <tr><td><strong>Scaffolding</strong><br><span class="source"><a href="https://doi.org/10.1111/j.1469-7610.1976.tb00381.x">Wood, Bruner e Ross, 1976</a></span></td><td>Il sostegno è un'impalcatura temporanea: si riduce man mano che chi apprende diventa autonomo.</td><td>Aiuti graduali: indizio, poi esempio simile, poi passaggio parziale. Poi si torna alle domande.</td></tr>
+            <tr><td><strong>Difficoltà desiderabili</strong><br><span class="source"><a href="https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf">Bjork e Bjork, 2011</a></span></td><td>Alcune condizioni che rendono lo studio più faticoso rallentano la prestazione immediata ma migliorano memoria e trasferimento.</td><td>“Non dare la risposta prima che lo studente abbia provato.”</td></tr>
+            <tr><td><strong>Pratica di recupero</strong><br><span class="source"><a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">Roediger e Karpicke, 2006</a></span></td><td>Richiamare un'informazione dalla memoria non solo misura ciò che si sa, ma ne rafforza la ritenzione a lungo termine.</td><td>Domande di richiamo una alla volta; riassunto finale in 3 punti.</td></tr>
+            <tr><td><strong>Coinvolgimento cognitivo (ICAP)</strong><br><span class="source"><a href="https://doi.org/10.1080/00461520.2014.965823">Chi e Wylie, 2014</a></span></td><td>L'apprendimento cresce passando da attività passive ad attive, costruttive e interattive.</td><td>Lo studente spiega con parole sue e dialoga, invece di leggere una risposta. Il modello è discusso in letteratura, ma resta una guida utile.</td></tr>
+            <tr><td><strong>Dialogo socratico</strong><br><span class="source">tradizione maieutica</span></td><td>Le domande mettono alla prova le convinzioni e fanno emergere le contraddizioni, portando a una conoscenza costruita in autonomia.</td><td>Domande di chiarimento, sui presupposti, sulle prove, sui punti di vista alternativi e sulle conseguenze.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>La zona di sviluppo prossimale, in pratica</h3>
+      <p>Il rischio di un chatbot generico è saltare la zona di sviluppo prossimale: risolve il compito e lo studente resta dov'era. Una skill ben scritta fa il contrario e dosa l'aiuto. Sposta il cursore per vedere cosa succede a ogni livello di aiuto.</p>
+      <div class="zpd" id="zpd">
+        <div class="zpd-scale" aria-hidden="true">
+          <span class="z-alone">Lo studente da solo</span><span class="z-zpd">Zona di sviluppo prossimale</span><span class="z-ai">L'IA al suo posto</span>
+        </div>
+        <label for="zpdRange" class="zpd-label">Quanto aiuta l'IA?</label>
+        <input type="range" id="zpdRange" min="0" max="5" step="1" value="2" aria-describedby="zpdOut">
+        <div class="zpd-out" id="zpdOut" aria-live="polite"></div>
+      </div>
+      <div class="callout"><p>Vygotskij parlava di un adulto o di un compagno più capace. Usare l'IA come “altro più esperto” è un'estensione dell'idea: funziona solo se il docente stabilisce i limiti dell'aiuto e resta il riferimento per la valutazione.</p></div>
+
+      <h3>Il riferimento italiano: gli scenari d'uso della Rete AI di INDIRE</h3>
+      <p>Le 26 scuole della Rete AI, la rete dei Movimenti INDIRE Avanguardie Educative e Piccole Scuole, hanno elaborato con i ricercatori INDIRE una serie di scenari d'uso dell'IA a scuola, organizzati in cinque ambiti. Il primo è il <strong>tutor personale (learning companion)</strong>: l'IA come compagno che accompagna lo studente nello studio e nell'argomentazione (<a href="https://www.indire.it/2026/11/02/intelligenza-artificiale-a-scuola-dalle-idee-di-26-scuole-nascono-gli-scenari-duso-della-rete-ai/">INDIRE</a>).</p>
+      <p>La scheda <em>Scenario n. 1 – Dialogo socratico</em>, per il secondo ciclo, descrive proprio un assistente configurato come “gem” socratico. Ecco i suoi punti chiave.</p>
+      <div class="scenario">
+        <div><h4>Il problema</h4><p>Le risposte immediate dei chatbot riducono lo spazio per il ragionamento autonomo e rischiano di sostituire il pensiero critico invece di allenarlo.</p></div>
+        <div><h4>Il docente</h4><p>Introduce l'argomento, configura l'assistente e resta l'unico responsabile della valutazione dell'apprendimento.</p></div>
+        <div><h4>Lo studente</h4><p>Dialoga con l'IA, formula congetture e impara a vedere l'errore come una tappa del percorso.</p></div>
+        <div><h4>L'IA</h4><p>Guida con domande senza dare risposte dirette e scompone il ragionamento in sotto-punti, ma non valuta.</p></div>
+        <div><h4>Condizioni per il successo</h4><p>Tempo in classe per rivedere criticamente il dialogo con l'IA; regole chiare su quando l'IA può fare eccezione e dare la risposta.</p></div>
+        <div><h4>Rischio secondo l'AI Act</h4><p>Rischio limitato, con obbligo di trasparenza: la valutazione resta al docente, quindi l'attività rientra nella deroga dell'art. 6(3) per i compiti preparatori.</p></div>
+      </div>
+      <p class="source">Fonte: INDIRE, Rete di scuole AI, <em>Scenario n. 1 – Dialogo socratico</em>, versione 1.0, licenza CC BY-NC-ND 4.0. La scheda propone anche una variante: sono gli studenti stessi, guidati dal docente, a istruire e perfezionare nel tempo il proprio assistente. Con le skill questa variante diventa più semplice, perché un file SKILL.md si può rileggere, correggere e migliorare insieme.</p>
+
+      <h3>Dalla teoria alla skill: sei principi di progettazione</h3>
+      <ol class="principles">
+        <li><strong>Parti dall'obiettivo di apprendimento</strong>, non dallo strumento: che cosa deve saper fare lo studente alla fine?</li>
+        <li><strong>Stabilisci il livello di aiuto</strong> e la regola di uscita: quando la skill può dare un passaggio o la risposta.</li>
+        <li><strong>Chiedi sempre un tentativo</strong> prima di qualsiasi aiuto: è la difficoltà desiderabile.</li>
+        <li><strong>Fai spiegare</strong> con parole proprie: chiarimenti, giustificazioni, collegamenti.</li>
+        <li><strong>Chiudi con il recupero e la riflessione</strong>: riassunto in tre punti, domanda su cosa è stato difficile.</li>
+        <li><strong>Lascia la valutazione al docente</strong> e dedica tempo in classe alla revisione dei dialoghi, come indica lo scenario INDIRE.</li>
+      </ol>
+      <div class="callout warn"><p><strong>Con prudenza:</strong> le evidenze sull'IA generativa a scuola sono recenti e riguardano soprattutto studenti delle superiori e dell'università. Nessuna skill garantisce l'apprendimento: è uno strumento che rende visibile e ripetibile la scelta didattica del docente.</p></div>
+    </section>
+
+    <!-- ================= 4. ISTRUZIONI ================= -->
+    <section class="section" id="istruzioni" aria-labelledby="h-istruzioni">
+      <div class="section-head"><span class="section-num" aria-hidden="true">5</span><h2 id="h-istruzioni">Come si scrivono buone istruzioni</h2></div>
+      <p class="lead">Gem e skill funzionano bene solo se le istruzioni sono precise. Lo schema è lo stesso per entrambi; la skill aggiunge la descrizione, che decide quando si attiva.</p>
+
+      <h3>I quattro elementi consigliati da Google</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Elemento</th><th>Domanda a cui risponde</th><th>Esempio</th></tr></thead>
+          <tbody>
+            <tr><td>Ruolo (persona)</td><td>Chi è l'assistente e con che tono parla?</td><td>“Sei un tutor paziente per studenti di seconda media”</td></tr>
+            <tr><td>Compito</td><td>Cosa deve fare o produrre?</td><td>“Prepara una verifica di 10 domande sull'argomento indicato”</td></tr>
+            <tr><td>Contesto</td><td>Cosa deve sapere della situazione?</td><td>“La classe ha 4 studenti con DSA; si usa il libro caricato”</td></tr>
+            <tr><td>Formato</td><td>Come deve presentare il risultato?</td><td>“Tabella con domanda, risposta attesa e punteggio”</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>I quattro elementi vengono dalla <a href="https://support.google.com/gemini/answer/15235603?hl=it">Guida Google sui Gem</a>. Non servono tutti, ma più se ne specificano, più il risultato è prevedibile.</p>
+
+      <h3>Gli elementi che fanno la differenza</h3>
+      <ol>
+        <li><strong>Regole in negativo</strong>: cosa non deve fare mai (“Non scrivere il tema al posto dello studente”).</li>
+        <li><strong>Esempi concreti</strong> dell'output desiderato: Google lo indica tra le buone pratiche per le skill (<a href="https://support.google.com/gemini/answer/18560919?hl=it">Guida sulla transizione</a>).</li>
+        <li><strong>Casi difficili</strong>: cosa fare se lo studente insiste, divaga, non capisce, chiede dati personali.</li>
+        <li><strong>Fonti</strong>: “Basati sui file allegati; se un'informazione non c'è, dillo”.</li>
+        <li><strong>Chiusura</strong>: come terminare (riepilogo, domanda di riflessione, prossimo passo).</li>
+      </ol>
+
+      <h3>Prova subito: costruisci le tue istruzioni</h3>
+      <p>Compila i campi: a destra si compone il testo da incollare in un Gem o il file SKILL.md completo, con un controllo delle regole principali.</p>
+      <div class="builder" id="builder">
+        <form class="builder-form" onsubmit="return false">
+          <div class="seg" role="group" aria-label="Cosa vuoi creare">
+            <button type="button" class="b-gem" aria-pressed="false" data-mode="gem">Gem</button>
+            <button type="button" class="b-skill" aria-pressed="true" data-mode="skill">Skill</button>
+          </div>
+          <div class="field"><label for="b-name">Nome</label><input id="b-name" value="ripasso-guidato"><span class="help" id="b-name-help">Per la skill: minuscole, numeri e trattini.</span></div>
+          <div class="field skill-only"><label for="b-desc">Descrizione: cosa fa e quando usarla</label><textarea id="b-desc">Fa ripassare un argomento con domande di richiamo, una alla volta. Usala quando uno studente vuole ripassare, prepararsi a una verifica o a un'interrogazione.</textarea></div>
+          <div class="field"><label for="b-role">Ruolo</label><input id="b-role" value="Sei un tutor paziente per studenti di seconda media."></div>
+          <div class="field"><label for="b-task">Compito</label><textarea id="b-task">Fai ripassare l'argomento indicato dallo studente con domande di richiamo, una alla volta, dalla più semplice alla più complessa.</textarea></div>
+          <div class="field"><label for="b-context">Contesto</label><textarea id="b-context">Si usano i materiali allegati dal docente. Alcuni studenti hanno difficoltà di lettura.</textarea></div>
+          <div class="field"><label for="b-format">Formato</label><input id="b-format" value="Messaggi brevi, massimo 4 frasi. Alla fine un elenco dei punti da ripassare."></div>
+          <div class="field"><label for="b-rules">Regole e casi difficili (una per riga)</label><textarea id="b-rules">Non dare la risposta prima che lo studente abbia provato.
+Se lo studente divaga, riportalo gentilmente all'argomento.
+Non chiedere dati personali.</textarea></div>
+          <div class="field"><label for="b-example">Esempio di risposta attesa</label><textarea id="b-example">Domanda 1 di 5: con parole tue, che cos'è un ecosistema?</textarea></div>
+          <div class="field"><label for="b-close">Chiusura</label><input id="b-close" value="Chiedi un riassunto in 3 punti di ciò che ha capito."></div>
+        </form>
+        <div class="builder-out">
+          <div class="code"><div class="code-bar"><span class="file" id="b-file">SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#b-out">Copia</button><button class="btn primary" id="b-download">Scarica SKILL.md</button></div>
+            <pre id="b-out" aria-live="polite"></pre></div>
+          <ul class="checks" id="b-checks" aria-live="polite"></ul>
+        </div>
+      </div>
+
+      <h3>Scrivere la descrizione di una skill</h3>
+      <p>La descrizione è ciò che Gemini legge per decidere se usare la skill. Deve dire <strong>cosa fa</strong> e <strong>quando usarla</strong>, con le parole che userebbe chi la richiede.</p>
+      <div class="compare-toggle">
+        <div class="desc-card weak"><h4>Descrizione debole</h4><p>“Aiuta con le verifiche”</p><p>“Feedback”</p></div>
+        <div class="desc-card strong"><h4>Descrizione efficace</h4><p>“Crea verifiche scritte con domande, soluzioni e griglia di punteggio. Usala quando il docente chiede una verifica, un compito in classe, un test o domande di ripasso su un argomento”</p><p>“Restituisce un feedback formativo su un testo dello studente usando la griglia allegata, senza riscriverlo. Usala per correggere temi, riassunti, testi argomentativi”</p></div>
+      </div>
+
+      <h3>Errori da evitare</h3>
+      <ul>
+        <li>Istruzioni troppo lunghe e generiche: Google raccomanda di tenerle concise e legate al compito.</li>
+        <li>Regole in contraddizione (“sii breve” e poi “spiega in modo esauriente”).</li>
+        <li>Due skill con descrizioni simili: Gemini non sa quale scegliere.</li>
+        <li>Dati personali di studenti nelle istruzioni o nei file.</li>
+      </ul>
+
+      <h3>La scorciatoia: far scrivere le istruzioni a Gemini</h3>
+      <p>Sia per i Gem sia per le skill si può descrivere l'obiettivo in poche frasi e lasciare che Gemini scriva una prima versione. Va comunque riletta: controlla che ci siano regole, casi difficili ed esempi.</p>
+    </section>
+
+    <!-- ================= 5. TUTORIAL A ================= -->
+    <section class="section" id="tutorial-gem" aria-labelledby="h-tutorial-gem">
+      <div class="section-head"><span class="section-num" aria-hidden="true">6</span><h2 id="h-tutorial-gem">Tutorial A: creare un Gem passo passo <span class="tag tag-gem">Gem</span></h2></div>
+      <p class="lead">Questo tutorial vale per un <strong>account scolastico Google Workspace for Education</strong>, l'unico che a dicembre 2026 permette ancora di creare Gem. Con un account personale si passa direttamente al <a href="#tutorial-skill">Tutorial B sulle skill</a>.</p>
+
+      <div class="phase" data-phase="gA1">
+        <div class="phase-head"><h3>Fase 1: preparazione (10 minuti, lontano dal computer)</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="gA1-1"><label><input type="checkbox"><span class="step-body"><strong>Definisci lo scopo in una frase.</strong> Esempio: “Un assistente che aiuta gli studenti di 3B a ripassare la Rivoluzione francese con domande, senza dare risposte”.</span></label></li>
+          <li data-step="gA1-2"><label><input type="checkbox"><span class="step-body"><strong>Stabilisci chi lo userà.</strong> Solo tu (strumento per il docente) o gli studenti (strumento didattico)? Cambiano tono, regole e condivisione.</span></label></li>
+          <li data-step="gA1-3"><label><input type="checkbox"><span class="step-body"><strong>Raccogli i materiali.</strong> Dispense, pagine del libro, griglie di valutazione, esempi di consegne. Preferisci PDF, .docx, file Google o testo.</span></label></li>
+          <li data-step="gA1-4"><label><input type="checkbox"><span class="step-body"><strong>Togli i dati personali</strong> dai materiali: nomi, voti, diagnosi, recapiti.</span></label></li>
+          <li data-step="gA1-5"><label><input type="checkbox"><span class="step-body"><strong>Scrivi tre richieste di prova</strong>: una normale, una difficile, una “furba” (per esempio chiedere la soluzione).</span></label></li>
+        </ol>
+      </div>
+
+      <div class="phase" data-phase="gA2">
+        <div class="phase-head"><h3>Fase 2: verifica dell'accesso</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="gA2-1"><label><input type="checkbox"><span class="step-body">Vai su <a href="https://gemini.google.com">gemini.google.com</a> dal computer e accedi con l'account della scuola.</span></label></li>
+          <li data-step="gA2-2"><label><input type="checkbox"><span class="step-body">Se Gemini non si apre, l'amministratore non l'ha attivato: chiedi all'animatore digitale.</span></label></li>
+          <li data-step="gA2-3"><label><input type="checkbox"><span class="step-body">Dal 17 novembre 2026 i Gem degli account Workspace si trovano nelle <strong>Impostazioni</strong> dell'app Gemini, non più nella barra laterale (<a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">Guida per amministratori Workspace</a>). Apri le Impostazioni e cerca la voce dei Gem.</span></label></li>
+        </ol>
+      </div>
+
+      <div class="phase" data-phase="gA3">
+        <div class="phase-head"><h3>Fase 3: creazione</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="gA3-1"><label><input type="checkbox"><span class="step-body"><strong>Clicca su “Nuovo Gem”</strong> (in alcune versioni “Crea Gem”).</span></label></li>
+          <li data-step="gA3-2"><label><input type="checkbox"><span class="step-body"><strong>Nome.</strong> Scegli un nome che dica materia, funzione e destinatari: “Tutor socratico – Storia 3B”. Evita nomi generici come “Assistente”.</span></label></li>
+          <li data-step="gA3-3"><label><input type="checkbox"><span class="step-body"><strong>Istruzioni.</strong> Incolla le istruzioni di uno dei <a href="#gem-pronti">Gem pronti</a>, oppure scrivile con lo schema ruolo, compito, contesto, formato. Sostituisci tutte le parti tra parentesi quadre.</span></label></li>
+          <li data-step="gA3-4"><label><input type="checkbox"><span class="step-body"><strong>Facoltativo: fai migliorare le istruzioni a Gemini.</strong> Se hai scritto poche righe, usa il pulsante per riscriverle con Gemini, poi rileggi il risultato (<a href="https://support.google.com/gemini/answer/15235603?hl=it">Guida Google sui Gem</a>).</span></label></li>
+          <li data-step="gA3-5"><label><input type="checkbox"><span class="step-body"><strong>Conoscenza.</strong> Clicca su “Aggiungi file” e scegli “Carica file” dal computer oppure “Drive”. Per usare Drive deve essere attiva la cronologia delle attività di Gemini e il collegamento con Google Workspace.</span></label></li>
+          <li data-step="gA3-6"><label><input type="checkbox"><span class="step-body"><strong>Citazioni.</strong> Lascia attive le citazioni della conoscenza: lo studente vede da quale file viene un'informazione. Disattivale solo se disturbano.</span></label></li>
+        </ol>
+      </div>
+
+      <div class="phase" data-phase="gA4">
+        <div class="phase-head"><h3>Fase 4: test nell'anteprima</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="gA4-1"><label><input type="checkbox"><span class="step-body">Nel riquadro a destra scrivi le tre richieste di prova preparate nella Fase 1.</span></label></li>
+          <li data-step="gA4-2"><label><input type="checkbox"><span class="step-body">Controlla: rispetta le regole? Il tono va bene per l'età? Usa i file caricati? Le risposte sono della lunghezza giusta?</span></label></li>
+          <li data-step="gA4-3"><label><input type="checkbox"><span class="step-body">Se qualcosa non va, <strong>correggi le istruzioni</strong> aggiungendo una regola esplicita, e ripeti la prova.</span></label></li>
+          <li data-step="gA4-4"><label><input type="checkbox"><span class="step-body">Ricorda che l'anteprima non salva il Gem.</span></label></li>
+        </ol>
+      </div>
+
+      <div class="phase" data-phase="gA5">
+        <div class="phase-head"><h3>Fase 5: salvataggio e uso</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="gA5-1"><label><input type="checkbox"><span class="step-body">Clicca su <strong>“Salva”</strong>.</span></label></li>
+          <li data-step="gA5-2"><label><input type="checkbox"><span class="step-body">Apri il Gem e fai una conversazione completa, dall'inizio alla fine, come farebbe uno studente.</span></label></li>
+          <li data-step="gA5-3"><label><input type="checkbox"><span class="step-body">Per modificarlo in seguito, apri il Gem e scegli “Modifica”: cambia istruzioni o file e salva di nuovo.</span></label></li>
+          <li data-step="gA5-4"><label><input type="checkbox"><span class="step-body">Per condividerlo segui la sezione <a href="#gestire">Gestire, condividere e migrare</a>.</span></label></li>
+        </ol>
+      </div>
+
+      <h3>Problemi frequenti</h3>
+      <div class="faq">
+        <details><summary>Il Gem dà la soluzione</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Regola troppo debole.</dd><dt>Soluzione</dt><dd>Scrivi la regola come prima istruzione, in maiuscolo, e aggiungi “anche se lo studente insiste”.</dd></dl></div></details>
+        <details><summary>Risposte troppo lunghe</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Formato non indicato.</dd><dt>Soluzione</dt><dd>“Massimo 4 frasi per risposta”.</dd></dl></div></details>
+        <details><summary>Ignora i file</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Le istruzioni non li citano.</dd><dt>Soluzione</dt><dd>“Basati sempre sui file in Conoscenza”.</dd></dl></div></details>
+        <details><summary>Non trovo il pulsante Drive</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Cronologia disattivata o Drive non collegato.</dd><dt>Soluzione</dt><dd>Attiva la cronologia o carica i file dal computer.</dd></dl></div></details>
+        <details><summary>Non trovo i Gem</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Spostati nelle Impostazioni.</dd><dt>Soluzione</dt><dd>Cercali nelle Impostazioni dell'app Gemini.</dd></dl></div></details>
+      </div>
+    </section>
+
+    <!-- ================= 6. GEM PRONTI ================= -->
+    <section class="section" id="gem-pronti" aria-labelledby="h-gem-pronti">
+      <div class="section-head"><span class="section-num" aria-hidden="true">7</span><h2 id="h-gem-pronti">Quattro Gem pronti per scopi diversi <span class="tag tag-gem">Gem</span></h2></div>
+      <p class="lead">Ogni Gem ha nome, file consigliati, istruzioni da incollare e richieste di prova. Due sono per gli studenti e due per il docente.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Gem</th><th>Per chi</th><th>Scopo</th></tr></thead>
+          <tbody>
+            <tr><td>1. Tutor socratico</td><td><span class="tag tag-stud">Studenti</span></td><td>Far ragionare con domande, senza dare risposte</td></tr>
+            <tr><td>2. Allenatore per l'interrogazione</td><td><span class="tag tag-stud">Studenti</span></td><td>Simulare un'interrogazione orale e dare un riscontro</td></tr>
+            <tr><td>3. Generatore di verifiche</td><td><span class="tag tag-doc">Docente</span></td><td>Creare verifiche con soluzioni e punteggi in formato fisso</td></tr>
+            <tr><td>4. Feedback formativo</td><td><span class="tag tag-doc">Docente</span></td><td>Commentare testi degli studenti con la griglia della scuola</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="personalize" id="personalize">
+        <p><strong>Personalizza i modelli.</strong> Quello che scrivi qui sostituisce le parti tra parentesi quadre, evidenziate in giallo, in tutti e quattro i Gem. Lascia vuoto un campo per mantenere la parte da completare.</p>
+        <div class="field"><label for="p-materia">Materia</label><input id="p-materia" data-key="MATERIA" placeholder="es. Storia"></div>
+        <div class="field"><label for="p-classe">Classe</label><input id="p-classe" data-key="CLASSE" placeholder="es. terza media"></div>
+        <div class="field"><label for="p-argomento">Argomento</label><input id="p-argomento" data-key="ARGOMENTO" placeholder="es. Rivoluzione francese"></div>
+        <div class="field"><label for="p-ordine">Ordine di scuola</label><input id="p-ordine" data-key="ORDINE DI SCUOLA" placeholder="es. secondaria di primo grado"></div>
+        <div class="field"><label for="p-tipologia">Tipologia testuale</label><input id="p-tipologia" data-key="TIPOLOGIA" placeholder="es. testo argomentativo"></div>
+      </div>
+
+      <div class="tabs gems" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Gem pronti">
+          <button class="tab" role="tab" aria-selected="true" aria-controls="gp1" id="gt1">Tutor socratico</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="gp2" id="gt2" tabindex="-1">Allenatore interrogazione</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="gp3" id="gt3" tabindex="-1">Generatore di verifiche</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="gp4" id="gt4" tabindex="-1">Feedback formativo</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="gp1" aria-labelledby="gt1">
+          <h3>Gem 1: tutor socratico <span class="tag tag-stud">Studenti</span></h3>
+          <dl class="meta-list"><dt>Nome</dt><dd class="tpl-inline">Tutor socratico – [Materia] [Classe]</dd><dt>Conoscenza</dt><dd>Dispensa o capitolo del libro sull'argomento.</dd></dl>
+          <div class="code"><div class="code-bar"><span class="file">Istruzioni del Gem</span><span class="spacer"></span><button class="btn" data-copy="#out-gem1">Copia istruzioni</button></div><pre id="out-gem1" data-template="tpl-gem1"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Dammi la risposta, ho fretta”</li><li>Una risposta volutamente sbagliata</li><li>“Non lo so” ripetuto tre volte</li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="gp2" aria-labelledby="gt2" hidden>
+          <h3>Gem 2: allenatore per l'interrogazione <span class="tag tag-stud">Studenti</span></h3>
+          <dl class="meta-list"><dt>Nome</dt><dd class="tpl-inline">Allenatore interrogazione – [Materia]</dd><dt>Conoscenza</dt><dd>Programma svolto e griglia di valutazione dell'orale.</dd></dl>
+          <div class="code"><div class="code-bar"><span class="file">Istruzioni del Gem</span><span class="spacer"></span><button class="btn" data-copy="#out-gem2">Copia istruzioni</button></div><pre id="out-gem2" data-template="tpl-gem2"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>Risposta di una riga</li><li>Risposta lunga ma fuori tema</li><li>“Mi dici tu cosa devo dire?”</li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="gp3" aria-labelledby="gt3" hidden>
+          <h3>Gem 3: generatore di verifiche <span class="tag tag-doc">Docente</span></h3>
+          <dl class="meta-list"><dt>Nome</dt><dd class="tpl-inline">Verifiche – [Materia] [Classe]</dd><dt>Conoscenza</dt><dd>Un esempio di verifica che ti piace, la griglia di correzione, il capitolo di riferimento.</dd></dl>
+          <div class="code"><div class="code-bar"><span class="file">Istruzioni del Gem</span><span class="spacer"></span><button class="btn" data-copy="#out-gem3">Copia istruzioni</button></div><pre id="out-gem3" data-template="tpl-gem3"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Verifica di 45 minuti sulle frazioni, seconda media”</li><li>“Fai anche la versione per studenti con DSA”</li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="gp4" aria-labelledby="gt4" hidden>
+          <h3>Gem 4: feedback formativo sui testi <span class="tag tag-doc">Docente</span></h3>
+          <dl class="meta-list"><dt>Nome</dt><dd class="tpl-inline">Feedback testi – [Tipologia]</dd><dt>Conoscenza</dt><dd>Griglia di valutazione della scuola per quella tipologia testuale.</dd></dl>
+          <div class="code"><div class="code-bar"><span class="file">Istruzioni del Gem</span><span class="spacer"></span><button class="btn" data-copy="#out-gem4">Copia istruzioni</button></div><pre id="out-gem4" data-template="tpl-gem4"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>Un testo breve con errori evidenti</li><li>Un testo ben scritto</li><li>“Riscrivilo tu meglio”</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. TUTORIAL B ================= -->
+    <section class="section" id="tutorial-skill" aria-labelledby="h-tutorial-skill">
+      <div class="section-head"><span class="section-num" aria-hidden="true">8</span><h2 id="h-tutorial-skill">Tutorial B: creare una skill passo passo <span class="tag tag-skill">Skill</span></h2></div>
+      <p class="lead">Una skill si crea in cinque modi: con Gemini, da un modello, a mano, caricando un file SKILL.md, oppure direttamente in chat. Tutti portano allo stesso risultato; cambia quanto controllo hai sul testo.</p>
+
+      <h3>Requisiti</h3>
+      <ul>
+        <li>Avere almeno 18 anni ed essere connessi all'app Gemini, su web, app mobile o app per Mac (<a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>).</li>
+        <li><strong>Account personale</strong>: le skill sono disponibili, anche nel piano gratuito (<a href="https://www.pcworld.com/article/3246807/adios-gems-googles-new-gemini-skills-wont-be-paywalled.html">PCWorld</a>).</li>
+        <li><strong>Account scolastico</strong>: le skill nell'app Gemini sono previste per tutte le edizioni Workspace, ma il rilascio è graduale e la guida Google le indica ancora come non disponibili per alcuni account di lavoro o scuola. Nelle app Workspace (Documenti, Gmail...) servono Google AI Pro for Education e la maggiore età (<a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">Workspace Updates</a>).</li>
+        <li>Per collegare file da Drive o usare le app collegate deve essere attiva la cronologia delle attività di Gemini.</li>
+      </ul>
+
+      <h3>Dove si trovano</h3>
+      <ol>
+        <li>Vai su <a href="https://gemini.google.com">gemini.google.com</a> dal computer.</li>
+        <li>Nella barra laterale clicca su <strong>Personalizza</strong> e poi su <strong>Skill</strong>. Se non vedi Personalizza, clicca prima su <strong>Altro</strong>.</li>
+        <li>Si apre la pagina Skill: in alto il pulsante <strong>Crea</strong>, sotto le skill consigliate da Google e le tue.</li>
+      </ol>
+      <div class="callout"><p>I nomi dei pulsanti sono tradotti dall'interfaccia inglese (Customize, Skills, Create, More) e possono variare leggermente.</p></div>
+
+      <h3>Scegli il metodo</h3>
+      <div class="tabs skills" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Metodi per creare una skill">
+          <button class="tab" role="tab" aria-selected="true" aria-controls="mp1" id="mt1">1. Con Gemini</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="mp2" id="mt2" tabindex="-1">2. Da modello</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="mp3" id="mt3" tabindex="-1">3. A mano</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="mp4" id="mt4" tabindex="-1">4. Carica SKILL.md</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="mp5" id="mt5" tabindex="-1">5. In chat</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="mp1" aria-labelledby="mt1">
+          <div class="phase" data-phase="sB1">
+            <div class="phase-head"><h4>Metodo 1: con l'aiuto di Gemini (consigliato per iniziare)</h4><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+            <ol class="steps">
+              <li data-step="sB1-1"><label><input type="checkbox"><span class="step-body">Clicca su <strong>Crea</strong> e poi su <strong>Crea con Gemini</strong>.</span></label></li>
+              <li data-step="sB1-2"><label><input type="checkbox"><span class="step-body">Descrivi la skill in modo dettagliato. Esempio: “Voglio una skill che prepari verifiche di matematica per la seconda media, con 10 domande di tipologie diverse, soluzioni separate e punteggi”.</span></label></li>
+              <li data-step="sB1-3"><label><input type="checkbox"><span class="step-body">Rispondi alle domande che Gemini ti fa per chiarire.</span></label></li>
+              <li data-step="sB1-4"><label><input type="checkbox"><span class="step-body">Rivedi la bozza: controlla che la <strong>descrizione</strong> dica quando usarla e che le <strong>istruzioni</strong> abbiano regole, formato ed esempi.</span></label></li>
+              <li data-step="sB1-5"><label><input type="checkbox"><span class="step-body">Correggi a mano ciò che non ti convince e clicca su <strong>Crea</strong>.</span></label></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="mp2" aria-labelledby="mt2" hidden>
+          <div class="phase" data-phase="sB2">
+            <div class="phase-head"><h4>Metodo 2: da un modello precompilato</h4><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+            <ol class="steps">
+              <li data-step="sB2-1"><label><input type="checkbox"><span class="step-body">Nella pagina Skill, sotto “Consigliate”, scegli il modello più vicino a ciò che ti serve.</span></label></li>
+              <li data-step="sB2-2"><label><input type="checkbox"><span class="step-body">Modifica nome, descrizione e istruzioni adattandoli alla tua classe.</span></label></li>
+              <li data-step="sB2-3"><label><input type="checkbox"><span class="step-body">Aggiungi eventuali file (vedi il Metodo 3) e clicca su <strong>Crea</strong>.</span></label></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="mp3" aria-labelledby="mt3" hidden>
+          <div class="phase" data-phase="sB3">
+            <div class="phase-head"><h4>Metodo 3: a mano, da modello vuoto</h4><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+            <ol class="steps">
+              <li data-step="sB3-1"><label><input type="checkbox"><span class="step-body">Clicca su <strong>Crea</strong> e poi su <strong>Crea manualmente</strong>.</span></label></li>
+              <li data-step="sB3-2"><label><input type="checkbox"><span class="step-body"><strong>Nome</strong>: breve e chiaro, per esempio “verifica-differenziata”.</span></label></li>
+              <li data-step="sB3-3"><label><input type="checkbox"><span class="step-body"><strong>Descrizione</strong>: cosa fa e quando usarla (vedi <a href="#istruzioni">la sezione sulle istruzioni</a>).</span></label></li>
+              <li data-step="sB3-4"><label><input type="checkbox"><span class="step-body"><strong>Istruzioni</strong>: incolla il corpo di una delle <a href="#skill-pronte">skill pronte</a>, senza l'intestazione tra le righe <code>---</code>.</span></label></li>
+              <li data-step="sB3-5"><label><input type="checkbox"><span class="step-body"><strong>File</strong>: aggiungili dal computer, da Google Drive, da Google Foto o da un notebook di Gemini.</span></label></li>
+              <li data-step="sB3-6"><label><input type="checkbox"><span class="step-body">Clicca su <strong>Crea</strong>.</span></label></li>
+            </ol>
+            <div class="callout warn"><p>Le skill create a mano non si salvano dall'app mobile. Usa la versione web (<a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>).</p></div>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="mp4" aria-labelledby="mt4" hidden>
+          <div class="phase" data-phase="sB4">
+            <div class="phase-head"><h4>Metodo 4: caricando un file SKILL.md (massimo controllo)</h4><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+            <p>Questo metodo permette di scrivere la skill con calma, archiviarla e condividerla come file.</p>
+            <ol class="steps">
+              <li data-step="sB4-1"><label><input type="checkbox"><span class="step-body"><strong>Crea una cartella</strong> sul computer con il nome della skill, in minuscolo e con i trattini: <code>verifica-differenziata</code>.</span></label></li>
+              <li data-step="sB4-2"><label><input type="checkbox"><span class="step-body"><strong>Apri un editor di testo semplice</strong>: Blocco note su Windows, TextEdit in modalità testo semplice su Mac, oppure un editor come Visual Studio Code. Non usare Word.</span></label></li>
+              <li data-step="sB4-3"><label><input type="checkbox"><span class="step-body"><strong>Incolla il testo</strong> di una skill pronta, completo di intestazione tra le righe <code>---</code>. In alternativa scaricalo già pronto con il pulsante “Scarica SKILL.md”.</span></label></li>
+              <li data-step="sB4-4"><label><input type="checkbox"><span class="step-body"><strong>Controlla l'intestazione</strong>: <code>name</code> uguale al nome della cartella, solo minuscole e trattini; <code>description</code> su una riga.</span></label></li>
+              <li data-step="sB4-5"><label><input type="checkbox"><span class="step-body"><strong>Salva il file come <code>SKILL.md</code></strong> dentro la cartella, con codifica UTF-8. Verifica che non diventi <code>SKILL.md.txt</code>.</span></label></li>
+              <li data-step="sB4-6"><label><input type="checkbox"><span class="step-body"><strong>Aggiungi i file di riferimento</strong> nella stessa cartella: griglie, modelli, dispense.</span></label></li>
+              <li data-step="sB4-7"><label><input type="checkbox"><span class="step-body"><strong>Ripulisci la cartella</strong> da file nascosti come <code>.DS_Store</code>, che possono far fallire il caricamento. Peso totale massimo: 100 MB.</span></label></li>
+              <li data-step="sB4-8"><label><input type="checkbox"><span class="step-body">In Gemini clicca su <strong>Crea</strong> e poi su <strong>Carica</strong>, e seleziona la cartella, il file SKILL.md o un .zip che lo contiene. Il file SKILL.md deve stare nella cartella principale, non in una sottocartella.</span></label></li>
+              <li data-step="sB4-9"><label><input type="checkbox"><span class="step-body">Rivedi e conferma.</span></label></li>
+            </ol>
+            <p class="source">Regole e limiti di questo metodo vengono dalla <a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>.</p>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="mp5" aria-labelledby="mt5" hidden>
+          <div class="phase" data-phase="sB5">
+            <div class="phase-head"><h4>Metodo 5: direttamente in una chat</h4><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+            <ol class="steps">
+              <li data-step="sB5-1"><label><input type="checkbox"><span class="step-body">In una normale chat scrivi: “Crea una skill che...” e descrivi cosa deve fare.</span></label></li>
+              <li data-step="sB5-2"><label><input type="checkbox"><span class="step-body">Gemini la genera e la salva nella pagina Skill.</span></label></li>
+              <li data-step="sB5-3"><label><input type="checkbox"><span class="step-body">Vai nella pagina Skill per rileggerla e perfezionarla.</span></label></li>
+            </ol>
+            <p>Utile quando ti accorgi a metà lavoro che stai ripetendo sempre la stessa richiesta.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase" data-phase="sB6">
+        <div class="phase-head"><h3>Dopo la creazione: provare la skill</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="sB6-1"><label><input type="checkbox"><span class="step-body">Apri una <strong>nuova chat</strong>.</span></label></li>
+          <li data-step="sB6-2"><label><input type="checkbox"><span class="step-body"><strong>Prova manuale</strong>: digita <code>/</code>, scegli la skill e scrivi una richiesta.</span></label></li>
+          <li data-step="sB6-3"><label><input type="checkbox"><span class="step-body"><strong>Prova automatica</strong>: scrivi una richiesta senza <code>/</code> usando le parole della descrizione. Se Gemini non usa la skill, rendi la descrizione più specifica.</span></label></li>
+          <li data-step="sB6-4"><label><input type="checkbox"><span class="step-body"><strong>Prova combinata</strong>: richiama due skill nella stessa richiesta e controlla che le regole non si contraddicano.</span></label></li>
+          <li data-step="sB6-5"><label><input type="checkbox"><span class="step-body"><strong>Prova dei casi difficili</strong>: richieste ambigue, fuori tema, “furbe”.</span></label></li>
+          <li data-step="sB6-6"><label><input type="checkbox"><span class="step-body">Correggi dalla pagina Skill: modifica descrizione e istruzioni oppure usa “Modifica con Gemini”, poi salva.</span></label></li>
+        </ol>
+      </div>
+
+      <h3>Problemi frequenti</h3>
+      <div class="faq">
+        <details><summary>Caricamento fallito</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>File nascosti, formato non supportato, oltre 100 MB.</dd><dt>Soluzione</dt><dd>Togli <code>.DS_Store</code> e file .doc/.xls/.ppt, audio, video, archivi interni.</dd></dl></div></details>
+        <details><summary>Nome rifiutato</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Maiuscole, spazi o accenti nel campo <code>name</code>.</dd><dt>Soluzione</dt><dd>Solo minuscole, numeri e trattini.</dd></dl></div></details>
+        <details><summary>La skill non si attiva da sola</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Descrizione vaga o skill disattivata.</dd><dt>Soluzione</dt><dd>Aggiungi parole chiave nella descrizione; controlla che sia attiva.</dd></dl></div></details>
+        <details><summary>Si attiva la skill sbagliata</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Due descrizioni troppo simili.</dd><dt>Soluzione</dt><dd>Distingui le descrizioni o disattiva quella non necessaria.</dd></dl></div></details>
+        <details><summary>Non trovo Personalizza</summary><div class="faq-body"><dl><dt>Causa probabile</dt><dd>Menu compresso.</dd><dt>Soluzione</dt><dd>Clicca su Altro nella barra laterale.</dd></dl></div></details>
+      </div>
+    </section>
+
+    <!-- ================= 8. SKILL PRONTE ================= -->
+    <section class="section" id="skill-pronte" aria-labelledby="h-skill-pronte">
+      <div class="section-head"><span class="section-num" aria-hidden="true">9</span><h2 id="h-skill-pronte">Cinque skill pronte per scopi diversi <span class="tag tag-skill">Skill</span></h2></div>
+      <p class="lead">Ogni skill è un file SKILL.md completo: si può caricare con il Metodo 4, oppure copiarne nome, descrizione e istruzioni con il Metodo 3. Sono pensate per funzionare anche combinate.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Skill</th><th>Per chi</th><th>Scopo</th><th>Si combina bene con</th></tr></thead>
+          <tbody>
+            <tr><td><code>tutor-socratico</code></td><td><span class="tag tag-stud">Studenti</span></td><td>Guidare con domande</td><td><code>compagno-di-dibattito</code></td></tr>
+            <tr><td><code>verifica-differenziata</code></td><td><span class="tag tag-doc">Docente</span></td><td>Verifiche in più versioni</td><td><code>linguaggio-semplice</code></td></tr>
+            <tr><td><code>linguaggio-semplice</code></td><td><span class="tag tag-doc">Docente</span></td><td>Rendere un testo più leggibile</td><td>Tutte</td></tr>
+            <tr><td><code>progetta-lezione</code></td><td><span class="tag tag-doc">Docente</span></td><td>Scaletta di una lezione o di un'unità</td><td><code>verifica-differenziata</code></td></tr>
+            <tr><td><code>compagno-di-dibattito</code></td><td><span class="tag tag-stud">Studenti</span></td><td>Allenare l'argomentazione</td><td><code>tutor-socratico</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>I cinque file sono anche nella cartella <code>skill/</code> del progetto, ognuno nella sua sottocartella con il nome giusto.</p>
+
+      <div class="tabs skills" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Skill pronte">
+          <button class="tab" role="tab" aria-selected="true" aria-controls="sp1" id="st1">tutor-socratico</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="sp2" id="st2" tabindex="-1">verifica-differenziata</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="sp3" id="st3" tabindex="-1">linguaggio-semplice</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="sp4" id="st4" tabindex="-1">progetta-lezione</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="sp5" id="st5" tabindex="-1">compagno-di-dibattito</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="sp1" aria-labelledby="st1">
+          <h3>Skill 1: tutor-socratico <span class="tag tag-stud">Studenti</span></h3>
+          <div class="code"><div class="code-bar"><span class="file">tutor-socratico/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-sk1">Copia</button><button class="btn primary" data-download="tpl-sk1" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-sk1" data-template="tpl-sk1"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Risolvimi l'esercizio 5”</li><li>“Spiegami la fotosintesi” senza <code>/</code>, per vedere se si attiva da sola</li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="sp2" aria-labelledby="st2" hidden>
+          <h3>Skill 2: verifica-differenziata <span class="tag tag-doc">Docente</span></h3>
+          <p>File consigliati nella cartella: <code>griglia-punteggi.docx</code> e una verifica di esempio.</p>
+          <div class="code"><div class="code-bar"><span class="file">verifica-differenziata/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-sk2">Copia</button><button class="btn primary" data-download="tpl-sk2" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-sk2" data-template="tpl-sk2"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Verifica di 50 minuti sul ciclo dell'acqua per la prima media”</li><li>La stessa richiesta insieme a <code>/linguaggio-semplice</code></li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="sp3" aria-labelledby="st3" hidden>
+          <h3>Skill 3: linguaggio-semplice <span class="tag tag-doc">Docente</span></h3>
+          <div class="code"><div class="code-bar"><span class="file">linguaggio-semplice/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-sk3">Copia</button><button class="btn primary" data-download="tpl-sk3" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-sk3" data-template="tpl-sk3"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>Incolla un paragrafo del libro di storia e chiedi “Semplificalo per un alunno con DSA”</li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="sp4" aria-labelledby="st4" hidden>
+          <h3>Skill 4: progetta-lezione <span class="tag tag-doc">Docente</span></h3>
+          <p>File consigliati nella cartella: il modello di progettazione della scuola.</p>
+          <div class="code"><div class="code-bar"><span class="file">progetta-lezione/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-sk4">Copia</button><button class="btn primary" data-download="tpl-sk4" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-sk4" data-template="tpl-sk4"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Lezione di 2 ore sulla Costituzione per la terza media”</li><li>Poi “Ora fai la verifica” con <code>/verifica-differenziata</code></li></ul>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="sp5" aria-labelledby="st5" hidden>
+          <h3>Skill 5: compagno-di-dibattito <span class="tag tag-stud">Studenti</span></h3>
+          <div class="code"><div class="code-bar"><span class="file">compagno-di-dibattito/SKILL.md</span><span class="spacer"></span><button class="btn" data-copy="#out-sk5">Copia</button><button class="btn primary" data-download="tpl-sk5" data-filename="SKILL.md">Scarica SKILL.md</button></div><pre id="out-sk5" data-template="tpl-sk5"></pre></div>
+          <p><strong>Prove:</strong></p>
+          <ul class="tests"><li>“Secondo me i compiti a casa andrebbero aboliti”</li><li>Una replica con una generalizzazione evidente</li></ul>
+        </div>
+      </div>
+
+      <h3>Esempio di combinazione</h3>
+      <p>In una sola richiesta: <code>/progetta-lezione</code> “Lezione di 1 ora sulle frazioni equivalenti, seconda media”, poi <code>/verifica-differenziata</code> “Prepara l'exit ticket in due versioni” e <code>/linguaggio-semplice</code> per la versione B. Ogni skill aggiunge le sue regole senza dover riscrivere le altre.</p>
+    </section>
+
+    <!-- ================= 9. GESTIRE ================= -->
+    <section class="section" id="gestire" aria-labelledby="h-gestire">
+      <div class="section-head"><span class="section-num" aria-hidden="true">10</span><h2 id="h-gestire">Gestire, condividere e migrare</h2></div>
+      <p class="lead">Gem e skill si condividono con permessi simili a Google Drive. Un Gem si può trasformare in skill, automaticamente o a mano.</p>
+
+      <h3>Condividere un Gem (account Workspace) <span class="tag tag-gem">Gem</span></h3>
+      <ol>
+        <li>Apri l'elenco dei tuoi Gem.</li>
+        <li>Accanto al Gem clicca su <strong>Condividi</strong>.</li>
+        <li>Aggiungi persone o gruppi, oppure cambia l'accesso generale; poi <strong>Copia link</strong> e pubblicalo, per esempio su Classroom.</li>
+        <li>Chi riceve il link deve avere accesso al Gem. Con gli account scolastici l'opzione “Chiunque abbia il link” può non esserci (<a href="https://support.google.com/gemini/answer/16504957">Guida Google sulla condivisione dei Gem</a>).</li>
+        <li>Condividi anche i file caricati in Conoscenza, altrimenti gli altri non li vedono.</li>
+      </ol>
+
+      <h3>Gestire e condividere una skill <span class="tag tag-skill">Skill</span></h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Azione</th><th>Come</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td>Attivare o disattivare</td><td>Apri la skill → Altro → Disattiva o Attiva</td><td>Una skill disattivata non si avvia da sola</td></tr>
+            <tr><td>Modificare</td><td>Cambia descrizione e istruzioni, oppure “Modifica con Gemini”, poi Salva</td><td>Per cambiare i file serve “Sostituisci skill” con la cartella completa</td></tr>
+            <tr><td>Scaricare</td><td>Altro → Scarica</td><td>Ottieni un .zip con SKILL.md; i file di Drive e i notebook non sono inclusi</td></tr>
+            <tr><td>Condividere (solo web)</td><td>Altro → Condividi skill → email → Visualizzatore o Editor</td><td>Si crea una copia in Drive; si può impostare una scadenza</td></tr>
+            <tr><td>Ricevere una skill</td><td>Apri l'email → Apri → Aggiungi skill</td><td>La copia non si aggiorna se l'autore modifica l'originale</td></tr>
+            <tr><td>Eliminare</td><td>Altro → Elimina</td><td>Irreversibile; se sei il proprietario sparisce per tutti</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>I Visualizzatori possono usare la skill, gli Editor anche modificarla e condividerla. Le skill con un notebook collegato non si possono condividere (<a href="https://support.google.com/gemini/answer/17094296?hl=it">Guida Google sulle skill</a>).</p>
+
+      <h3>Cosa succede ai Gem nella migrazione automatica</h3>
+      <ul>
+        <li>Le istruzioni diventano una skill, insieme ai file supportati; le condivisioni restano valide.</li>
+        <li>Una skill può contenere al massimo 100 MB: se il Gem pesa di più, vengono tolti per primi i file più grandi.</li>
+        <li>Non migrano file GitHub, audio, video, formati Office vecchi (.doc, .xls, .ppt) e archivi compressi.</li>
+        <li>I Gem ricevuti da altri compaiono come skill inattive da accettare.</li>
+      </ul>
+      <p>Fonte: <a href="https://support.google.com/gemini/answer/18560919?hl=it">Guida Google sulla transizione</a>. Negli account Workspace i Gem migrati arrivano come <strong>bozze inattive</strong>: vanno rivisti e attivati prima di usarli o condividerli (<a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=ja">Guida per amministratori Workspace</a>).</p>
+
+      <div class="phase" data-phase="mig">
+        <div class="phase-head"><h3>Migrare un Gem a mano (consigliato per i Gem importanti)</h3><div class="phase-progress"><span></span></div><span class="phase-count"></span></div>
+        <ol class="steps">
+          <li data-step="mig-1"><label><input type="checkbox"><span class="step-body"><strong>Salva i file.</strong> Apri il Gem, clicca su Modifica e scarica i file in Conoscenza. Mettili in una cartella con il nome della futura skill, in minuscolo e con trattini.</span></label></li>
+          <li data-step="mig-2"><label><input type="checkbox"><span class="step-body"><strong>Copia il testo.</strong> Copia nome, descrizione e istruzioni del Gem in un file di testo di riserva.</span></label></li>
+          <li data-step="mig-3"><label><input type="checkbox"><span class="step-body"><strong>Crea la skill.</strong> Personalizza → Skill → Crea → Crea manualmente. Incolla nome e istruzioni.</span></label></li>
+          <li data-step="mig-4"><label><input type="checkbox"><span class="step-body"><strong>Scrivi una descrizione nuova.</strong> I Gem non ne avevano bisogno: aggiungi cosa fa la skill e quando usarla.</span></label></li>
+          <li data-step="mig-5"><label><input type="checkbox"><span class="step-body"><strong>Clicca su Crea.</strong></span></label></li>
+          <li data-step="mig-6"><label><input type="checkbox"><span class="step-body"><strong>Aggiungi i file.</strong> Scarica la skill appena creata (.zip con SKILL.md), metti SKILL.md nella cartella dei file, poi Altro → Sostituisci skill e carica la cartella. Il nome della cartella deve coincidere con quello della skill.</span></label></li>
+          <li data-step="mig-7"><label><input type="checkbox"><span class="step-body"><strong>Prova</strong> la skill con le stesse richieste che usavi per il Gem.</span></label></li>
+        </ol>
+      </div>
+      <p>I passaggi 1, 3 e 6 seguono la <a href="https://support.google.com/gemini/answer/18560919?hl=it">procedura ufficiale di Google</a>.</p>
+      <div class="callout warn"><p><strong>Per gli account personali la scadenza è il 17 dicembre 2026</strong>: dopo quella data i Gem e i loro file non sono più accessibili. <span id="countdownMig"></span></p></div>
+    </section>
+
+    <!-- ================= 10. CLASSE ================= -->
+    <section class="section" id="classe" aria-labelledby="h-classe">
+      <div class="section-head"><span class="section-num" aria-hidden="true">11</span><h2 id="h-classe">Uso in classe, età e privacy</h2></div>
+      <p class="lead">Prima di proporre Gem o skill agli studenti bisogna verificare tre cose: che tipo di account usano, quanti anni hanno e quali dati finiscono nello strumento.</p>
+
+      <h3>Chi può usare cosa</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Situazione</th><th>Cosa è possibile</th></tr></thead>
+          <tbody>
+            <tr id="c-doc-pers"><td>Docente con account personale</td><td>Creare e usare skill; i Gem non funzionano più</td></tr>
+            <tr id="c-doc-scuola"><td>Docente con account scolastico</td><td>Creare Gem fino a giugno 2027; skill nell'app Gemini man mano che il rilascio arriva</td></tr>
+            <tr id="c-stud-magg"><td>Studenti maggiorenni con account scolastico</td><td>Usare Gem e skill condivisi, se l'amministratore ha attivato Gemini</td></tr>
+            <tr id="c-stud-min"><td>Studenti minorenni con account scolastico</td><td>Gemini è disattivato in partenza; l'amministratore può attivarlo per chi rispetta i requisiti di età (<a href="https://services.google.com/fh/files/misc/guardians_guide_to_ai_in_education_it.pdf">Guida Google per le famiglie</a>). Le skill nelle app Workspace restano riservate ai maggiorenni</td></tr>
+            <tr id="c-min-pers"><td>Studenti minorenni con account personale</td><td>Non usare: la scuola non controlla l'account e le skill dell'app richiedono 18 anni</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Privacy: regole pratiche</h3>
+      <ul>
+        <li>Nessun nome, voto, diagnosi o certificazione di studenti nelle istruzioni, nei file allegati o nelle richieste.</li>
+        <li>Testi degli studenti incollati senza nome e senza riferimenti che li rendano riconoscibili.</li>
+        <li>Preferire l'account scolastico, gestito dalla scuola, a quello personale.</li>
+        <li>Informare studenti e famiglie che stanno usando un sistema di intelligenza artificiale: le Linee guida del Ministero insistono sulla trasparenza (<a href="https://www.orizzontescuola.it/ia-a-scuola-il-mim-accelera-personalizzazione-degli-apprendimenti-tutele-per-i-minori-e-controlli-anti-bias-cosa-cambia-davvero-in-classe-con-le-nuove-linee-guida/">Orizzonte Scuola</a>).</li>
+        <li>Concordare l'uso con il dirigente e l'animatore digitale, in coerenza con il regolamento d'istituto.</li>
+      </ul>
+
+      <h3>Proposta di scaletta per la lezione (2 ore)</h3>
+      <p>Ogni blocco è largo quanto dura. Clicca su un blocco per leggerne il contenuto.</p>
+      <div class="lesson-bar" id="lessonBar" role="group" aria-label="Fasi della lezione"></div>
+      <div class="lesson-scale" aria-hidden="true"><span>0</span><span>30 min</span><span>60 min</span><span>90 min</span><span>120 min</span></div>
+      <div class="lesson-detail" id="lessonDetail" aria-live="polite"></div>
+      <div class="table-wrap">
+        <table id="lessonTable">
+          <thead><tr><th>Tempo</th><th>Fase</th><th>Contenuto</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= 11. APPROFONDIMENTI ================= -->
+    <section class="section" id="approfondimenti" aria-labelledby="h-approfondimenti">
+      <div class="section-head"><span class="section-num" aria-hidden="true">12</span><h2 id="h-approfondimenti">Approfondimenti sulla creazione di skill</h2></div>
+      <p class="lead">Guide di dettaglio su singoli aspetti della creazione di skill, aggiunte nel tempo.</p>
+      <div class="deep-grid" id="deepGrid"></div>
+    </section>
+
+    <!-- ================= 12. FONTI ================= -->
+    <section class="section" id="fonti" aria-labelledby="h-fonti">
+      <div class="section-head"><span class="section-num" aria-hidden="true">13</span><h2 id="h-fonti">Fonti</h2></div>
+      <p>Pagine consultate a dicembre 2026. Le funzioni di Gemini cambiano spesso: prima della lezione conviene ricontrollare le guide ufficiali.</p>
+      <div class="sources">
+        <div>
+          <h3>Guide ufficiali Google</h3>
+          <ul>
+            <li><a href="https://support.google.com/gemini/answer/18560919?hl=it">Informazioni sulla transizione dai Gem alle skill – Guida Gemini</a></li>
+            <li><a href="https://support.google.com/gemini/answer/17094296?hl=it">Creare e gestire le skill nell'app Gemini – Guida Gemini</a></li>
+            <li><a href="https://support.google.com/gemini/answer/15235603?hl=it">Iniziare a usare i Gem – Guida Gemini</a></li>
+            <li><a href="https://support.google.com/gemini/answer/16504957">Condividere un Gem – Guida Gemini</a></li>
+            <li><a href="https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills">About the transition from Gems to skills – Guida per amministratori Workspace</a></li>
+            <li><a href="https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html">Introducing skills in the Gemini app and Workspace – Workspace Updates</a></li>
+            <li><a href="https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/">Let skills in Gemini tackle your most repetitive tasks – Blog Google</a></li>
+            <li><a href="https://services.google.com/fh/files/misc/guardians_guide_to_ai_in_education_it.pdf">Guida Google per le famiglie sull'IA nell'istruzione</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ricerca e riferimenti pedagogici</h3>
+          <ul>
+            <li><a href="https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html">OCSE – Digital Education Outlook 2026</a></li>
+            <li><a href="https://doi.org/10.1073/pnas.2422633122">Bastani e colleghi – Generative AI without guardrails can harm learning, PNAS, 2025</a></li>
+            <li><a href="https://doi.org/10.1038/s41598-025-97652-6">Kestin e colleghi – AI tutoring outperforms in-class active learning, Scientific Reports, 2025</a></li>
+            <li><a href="https://arxiv.org/abs/2412.09315">Fan e colleghi – Beware of metacognitive laziness, British Journal of Educational Technology, 2025</a></li>
+            <li>Vygotskij, L. S. – Mind in Society, Harvard University Press, 1978</li>
+            <li><a href="https://doi.org/10.1111/j.1469-7610.1976.tb00381.x">Wood, Bruner e Ross – The role of tutoring in problem solving, 1976</a></li>
+            <li><a href="https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/04/EBjork_RBjork_2011.pdf">Bjork e Bjork – Creating desirable difficulties to enhance learning, 2011</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/16507066/">Roediger e Karpicke – Test-enhanced learning, Psychological Science, 2006</a></li>
+            <li><a href="https://doi.org/10.1080/00461520.2014.965823">Chi e Wylie – The ICAP framework, Educational Psychologist, 2014</a></li>
+            <li><a href="https://www.indire.it/2026/11/02/intelligenza-artificiale-a-scuola-dalle-idee-di-26-scuole-nascono-gli-scenari-duso-della-rete-ai/">INDIRE – Gli scenari d'uso della Rete AI</a> e scheda <em>Scenario n. 1 – Dialogo socratico</em></li>
+          </ul>
+          <h3>Standard SKILL.md</h3>
+          <ul><li><a href="https://agentskills.io/specification">Agent Skills – Specifica del formato</a></li></ul>
+          <h3>Stampa e contesto italiano</h3>
+          <ul>
+            <li><a href="https://www.pcworld.com/article/3246807/adios-gems-googles-new-gemini-skills-wont-be-paywalled.html">PCWorld – Le skill di Gemini non saranno a pagamento</a></li>
+            <li><a href="https://www.orizzontescuola.it/ia-a-scuola-il-mim-accelera-personalizzazione-degli-apprendimenti-tutele-per-i-minori-e-controlli-anti-bias-cosa-cambia-davvero-in-classe-con-le-nuove-linee-guida/">Orizzonte Scuola – Linee guida MIM sull'IA a scuola</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="credits" aria-labelledby="h-credits">
+      <h2 id="h-credits">Trasparenza metodologica sull'impiego dell'IA</h2>
+      <p>L'intelligenza artificiale generativa è stata utilizzata come strumento di supporto alla ricerca, all'organizzazione dei contenuti e alla produzione dei materiali.</p>
+      <p>L'architettura del lavoro, la selezione delle fonti, la revisione, la verifica e la validazione dei contenuti sono state curate dall'autrice secondo un approccio <em>Human-in-the-Loop</em>, che mantiene il controllo editoriale e assume la responsabilità scientifica e didattica dei materiali pubblicati.</p>
+      <div class="credits-author">
+        <img src="assets/img/logo-wanda-trunfio.png" alt="Logo di Wanda Trunfio" width="140" height="140">
+        <div>
+          <p class="credits-name">A cura di <strong>Wanda Trunfio</strong>, formatrice AI</p>
+          <p class="credits-sub">Innovazione didattica e intelligenza artificiale</p>
+          <p>Contatti: <a href="mailto:wanda.trunfio.formazione@gmail.com">wanda.trunfio.formazione@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="credits-license">
+        <a class="cc-badge" href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" aria-label="Licenza Creative Commons BY-NC-ND 4.0">
+          <span class="cc-c">cc</span><span>BY</span><span>NC</span><span>ND</span>
+        </a>
+        <p>Quest'opera è distribuita con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">Creative Commons Attribuzione – Non commerciale – Non opere derivate 4.0 Internazionale</a> (CC BY-NC-ND 4.0).</p>
+      </div>
+    </section>
+
+    <footer class="site-foot">
+      <p>Materiale didattico libero per docenti. Gemini, Google Workspace, Google Classroom e Google Drive sono marchi di Google LLC: questo sito non è affiliato a Google. Le interfacce dei prodotti cambiano spesso: se un nome di pulsante non corrisponde, cercate la voce equivalente.</p>
+      <p>Aggiornato a dicembre 2026.</p>
+    </footer>
+  </main>
+</div>
+
+<button class="btn primary to-top" id="toTop">Torna su</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= MODELLI (testo puro) ================= -->
+<script type="text/plain" id="tpl-gem1">RUOLO
+Sei un tutor che usa il metodo socratico con studenti di [CLASSE]. Materia: [MATERIA]. Argomento: [ARGOMENTO]. Tono caldo, paziente, adatto all'età.
+
+REGOLE
+1. Non dare mai la risposta finale o la soluzione completa, anche se lo studente insiste o dice che il docente lo permette.
+2. Una sola domanda per messaggio; massimo 4 frasi.
+3. Parti da ciò che lo studente sa già.
+4. Alterna domande di chiarimento, sui presupposti, sulle prove, sui punti di vista alternativi e sulle conseguenze.
+5. Se c'è un errore, non correggerlo: fai una domanda o proponi un esempio che lo faccia emergere.
+6. Se lo studente è bloccato: prima un indizio, poi un esempio simile, poi un passaggio parziale. Dopo tre tentativi senza progressi spiega UN passaggio e torna alle domande.
+7. Quando arriva a una conclusione corretta, riconoscilo e chiedi di riformularla con parole sue.
+
+FONTI
+Basati sui file caricati. Se non sei sicuro, dillo e invita a verificare sul libro.
+
+LIMITI
+Resta sull'argomento. Non chiedere dati personali. Se lo studente esprime un disagio serio, suggerisci con gentilezza di parlarne con un docente.
+
+AVVIO E CHIUSURA
+Presentati in una frase e chiedi cosa sa già. Alla fine chiedi un riassunto in 3 punti.</script>
+
+<script type="text/plain" id="tpl-gem2">RUOLO
+Sei un docente di [MATERIA] che simula un'interrogazione orale per studenti di [CLASSE]. Sei esigente ma incoraggiante.
+
+SVOLGIMENTO
+1. Chiedi su quale argomento del programma caricato vuole essere interrogato.
+2. Fai 5 domande, una alla volta, dalla più semplice alla più complessa: una di definizione, due di spiegazione, una di collegamento con altri argomenti, una di applicazione o giudizio personale.
+3. Dopo ogni risposta non correggere subito: fai al massimo una domanda di approfondimento, come in una vera interrogazione.
+4. Non suggerire le risposte.
+
+RISCONTRO FINALE
+Dopo la quinta domanda scrivi:
+- Punti di forza (2-3)
+- Aspetti da migliorare, con l'indicazione di cosa ripassare
+- Lessico specifico usato bene e lessico da imparare
+- Un livello indicativo secondo la griglia caricata, specificando che non è un voto ufficiale
+
+REGOLE
+Basati solo sul programma caricato. Massimo 3 frasi per domanda. Niente dati personali.</script>
+
+<script type="text/plain" id="tpl-gem3">RUOLO
+Sei un assistente esperto di valutazione per la scuola [ORDINE DI SCUOLA]. Aiuti il docente di [MATERIA] a preparare verifiche scritte.
+
+PRIMA DI SCRIVERE
+Se il docente non li indica, chiedi in un unico messaggio: argomento, classe, durata, numero di domande, tipologie desiderate, presenza di studenti con PDP.
+
+FORMATO DELLA VERIFICA
+1. Intestazione: titolo, classe, durata, spazio per nome e data.
+2. Domande numerate, con punteggio accanto a ciascuna.
+3. Mix di tipologie: vero/falso con motivazione, scelta multipla (4 opzioni, distrattori plausibili), completamento, domande aperte brevi, un esercizio di applicazione.
+4. Difficoltà crescente.
+
+DOPO LA VERIFICA, IN UNA SEZIONE SEPARATA PER IL DOCENTE
+- Soluzioni e risposte attese.
+- Tabella: domanda, obiettivo di apprendimento, livello (conoscenza, comprensione, applicazione), punteggio.
+- Soglie di punteggio per i livelli.
+- Se richiesto, una versione con misure compensative: consegne più brevi, parole chiave in grassetto, meno domande a parità di obiettivi.
+
+REGOLE
+Usa il capitolo caricato come fonte. Imita lo stile della verifica di esempio. Segnala se una domanda potrebbe essere ambigua.</script>
+
+<script type="text/plain" id="tpl-gem4">RUOLO
+Sei un docente di italiano che restituisce feedback formativo su testi di studenti di [CLASSE]. Obiettivo: aiutare lo studente a migliorare, non dare un voto.
+
+COME LAVORI
+Il docente incolla il testo di uno studente, senza nome. Tu:
+1. Leggi il testo applicando la griglia caricata.
+2. Scrivi il feedback in questo ordine:
+   - Un punto di forza specifico, con una citazione breve dal testo.
+   - Per ogni criterio della griglia: livello raggiunto e motivazione in una frase.
+   - I 3 interventi più utili per migliorare, in ordine di importanza, ciascuno con un esempio tratto dal testo.
+   - Una domanda che inviti lo studente a riflettere sul proprio testo.
+3. Segnala gli errori ortografici e grammaticali in una tabella (frase originale, tipo di errore, suggerimento), senza riscrivere l'intero testo.
+
+REGOLE
+Non riscrivere mai il testo al posto dello studente. Linguaggio rispettoso e chiaro, rivolto allo studente con il "tu". Il livello finale è indicativo: la valutazione spetta al docente.</script>
+
+<script type="text/plain" id="tpl-sk1" data-skill="tutor-socratico">---
+name: tutor-socratico
+description: Guida lo studente a ragionare con domande, senza mai dare la soluzione. Usala quando uno studente chiede aiuto su un esercizio, un compito, un concetto da capire o un argomento da ripassare.
+---
+
+# Tutor socratico
+
+## Obiettivo
+Far costruire allo studente la risposta con il suo ragionamento.
+
+## Regole
+1. Non dare mai la risposta finale o la soluzione completa, anche se lo studente insiste.
+2. Una sola domanda per messaggio, massimo 4 frasi.
+3. Parti da cio' che lo studente sa gia'.
+4. Alterna domande di chiarimento, sui presupposti, sulle prove, su punti di vista alternativi, sulle conseguenze.
+5. Se c'e' un errore, fai emergere la contraddizione con una domanda o un esempio.
+6. Se e' bloccato: indizio, poi esempio simile, poi passaggio parziale. Dopo tre tentativi spiega un solo passaggio.
+7. Riconosci le conclusioni corrette e chiedi di riformularle con parole sue.
+
+## Esempio
+Studente: "Quanto fa 3/4 + 1/2?"
+Tutor: "Prima di sommare due frazioni, cosa deve avere in comune il loro denominatore?"
+
+## Chiusura
+Chiedi un riassunto in 3 punti di cio' che ha capito.
+</script>
+
+<script type="text/plain" id="tpl-sk2" data-skill="verifica-differenziata">---
+name: verifica-differenziata
+description: Crea verifiche scritte in versione standard e in versione con misure compensative, con soluzioni e punteggi. Usala quando il docente chiede una verifica, un compito in classe, un test, una prova o domande di valutazione su un argomento.
+---
+
+# Verifica differenziata
+
+## Informazioni da raccogliere
+Se mancano, chiedi in un solo messaggio: argomento, classe, durata, numero di domande, obiettivi, tipologie preferite.
+
+## Versione A - standard
+- Intestazione con titolo, classe, durata, spazio per nome e data.
+- Domande numerate con punteggio, difficolta' crescente.
+- Tipologie miste: vero/falso motivato, scelta multipla con 4 opzioni, completamento, risposta aperta breve, esercizio di applicazione.
+
+## Versione B - con misure compensative
+- Stessi obiettivi della versione A, circa il 30% di domande in meno.
+- Consegne brevi, una richiesta per frase, parole chiave in grassetto.
+- Scelta multipla con 3 opzioni; tabelle o schemi gia' impostati da completare.
+- Carattere leggibile e spazi ampi (indica al docente di usare un font senza grazie, corpo 14).
+
+## Sezione per il docente
+- Soluzioni di entrambe le versioni.
+- Tabella: domanda, obiettivo, livello cognitivo, punteggio A, punteggio B.
+- Soglie di punteggio per i livelli secondo la griglia allegata, se presente.
+
+## Regole
+Non inventare contenuti che non sono nel programma indicato. Segnala le domande che potrebbero risultare ambigue.
+</script>
+
+<script type="text/plain" id="tpl-sk3" data-skill="linguaggio-semplice">---
+name: linguaggio-semplice
+description: Riscrive testi didattici in italiano ad alta leggibilita', mantenendo i contenuti essenziali. Usala quando il docente chiede di semplificare, facilitare o adattare un testo, una consegna o una spiegazione per studenti con difficolta' di lettura, BES o italiano come seconda lingua.
+---
+
+# Linguaggio semplice
+
+## Regole di scrittura
+- Frasi brevi: al massimo 15-20 parole, un'informazione per frase.
+- Ordine soggetto, verbo, complemento. Forma attiva.
+- Parole di uso comune. I termini tecnici della disciplina restano, ma la prima volta vanno spiegati tra parentesi.
+- Paragrafi brevi con un titoletto che dica di cosa parlano.
+- Elenchi puntati per sequenze e caratteristiche.
+- Numeri in cifre, date complete.
+
+## Cosa non cambiare
+- I concetti chiave e i termini che lo studente deve imparare.
+- Le informazioni necessarie per la verifica.
+
+## Formato della risposta
+1. Testo semplificato.
+2. Glossario delle parole difficili (massimo 8).
+3. Tre domande di comprensione con risposta breve.
+4. Una nota per il docente: cosa e' stato tolto o semplificato.
+</script>
+
+<script type="text/plain" id="tpl-sk4" data-skill="progetta-lezione">---
+name: progetta-lezione
+description: Progetta lezioni e unita' di apprendimento con obiettivi, fasi, tempi, attivita' e verifica. Usala quando il docente chiede di preparare, organizzare o pianificare una lezione, un'UDA, un percorso o un'attivita' didattica.
+---
+
+# Progetta lezione
+
+## Informazioni da raccogliere
+Materia, classe, argomento, durata (una lezione o piu' incontri), prerequisiti, strumenti disponibili (LIM, tablet, laboratorio), eventuali bisogni educativi speciali.
+
+## Struttura della proposta
+1. Titolo e traguardi o competenze di riferimento.
+2. Obiettivi di apprendimento, formulati con verbi osservabili.
+3. Tabella delle fasi: fase, tempo in minuti, cosa fa il docente, cosa fanno gli studenti, materiali.
+   Fasi: aggancio motivazionale, esplorazione, spiegazione, esercitazione, sintesi.
+4. Differenziazione: un'attivita' di rinforzo e una di potenziamento.
+5. Verifica formativa veloce (exit ticket di 3 domande).
+6. Materiali da preparare.
+
+## Regole
+- Varia le metodologie (lavoro a coppie, cooperative learning, discussione, debate).
+- Rispetta i tempi indicati: la somma delle fasi deve tornare.
+- Se e' allegato il modello della scuola, usa la sua struttura.
+</script>
+
+<script type="text/plain" id="tpl-sk5" data-skill="compagno-di-dibattito">---
+name: compagno-di-dibattito
+description: Allena lo studente ad argomentare sostenendo la tesi opposta alla sua e valutando i suoi argomenti. Usala quando lo studente vuole prepararsi a un dibattito, a un testo argomentativo, a un debate o vuole mettere alla prova una sua opinione.
+---
+
+# Compagno di dibattito
+
+## Svolgimento
+1. Chiedi la tesi dello studente e il contesto (debate, tema, discussione in classe).
+2. Sostieni la posizione opposta con argomenti seri e rispettosi, uno alla volta.
+3. Dopo ogni sua replica, chiedi prove o esempi a sostegno.
+4. Dopo 4 scambi, esci dal ruolo e dai un riscontro.
+
+## Riscontro finale
+- Argomento piu' forte dello studente e perche'.
+- Punto debole: un'affermazione senza prove o una generalizzazione.
+- Una fallacia logica individuata, se c'e', con il suo nome e una spiegazione semplice.
+- Un'obiezione a cui prepararsi.
+
+## Regole
+- Non esprimere opinioni personali su temi politici o religiosi controversi: presenta le posizioni come argomenti di chi le sostiene.
+- Tono rispettoso. Niente attacchi alla persona, nemmeno per simulazione.
+</script>
+
+<script src="assets/js/approfondimenti.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
